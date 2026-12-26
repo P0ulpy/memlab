@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CheatTable CheatEngineTableVersion="45">
+  <CheatEntries>
+    <CheatEntry>
+      <ID>100</ID>
+      <Description>"Owned Jai target: native thread writes 777"</Description>
+      <VariableType>Auto Assembler Script</VariableType>
+      <AssemblerScript>[ENABLE]
+// For tests/aa-target.jai only. Attach to its printed PID before enabling.
+aobScan(targetBlock,4D 45 4D 4C 41 42 5F 41 41 5F 54 41 52 47 45 54 7B 00 00 00)
+define(target,targetBlock+10)
+assert(target,7B 00 00 00)
+alloc(code,1000,target)
+registerSymbol(target)
+code:
+mov rax,target
+mov dword ptr [rax],309
+xor eax,eax
+ret
+createThreadAndWait(code)
+[DISABLE]
+target:
+dd 7B
+unregisterSymbol(target)
+dealloc(code)
+</AssemblerScript>
+      <CheatEntries>
+        <CheatEntry>
+          <ID>101</ID>
+          <Description>"Target value (available while script is enabled)"</Description>
+          <VariableType>4 Bytes</VariableType>
+          <Address>target</Address>
+        </CheatEntry>
+      </CheatEntries>
+    </CheatEntry>
+  </CheatEntries>
+</CheatTable>
