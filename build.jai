@@ -3,9 +3,6 @@
 #run {
     set_build_options_dc(.{do_output = false});
     build_executable("memlab", "src/inspector.jai");
-    build_executable("memlab-demo", "src/demo.jai");
-    build_executable("memlab-rover", "src/rover.jai");
-    build_executable("memlab-workshop", "src/workshop.jai");
 }
 
 build_executable :: (name: string, source: string) {
