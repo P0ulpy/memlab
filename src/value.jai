@@ -196,11 +196,11 @@ parse_value :: (field: Value_Type, source: string, pattern := false) -> (input: 
             if token.count != 2 return input, false;
             bits: u8;
             mask: u8;
-            for token {
+            for digit:token {
                 bits <<= 4;
                 mask <<= 4;
-                if pattern && it == #char "?" continue;
-                nibble := hex_digit(it);
+                if pattern && digit == #char "?" continue;
+                nibble := hex_digit(digit);
                 if nibble < 0 return input, false;
                 bits |= cast(u8) nibble;
                 mask |= 15;
