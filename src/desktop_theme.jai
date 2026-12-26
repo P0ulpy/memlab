@@ -44,19 +44,26 @@ theme_font :: (face: string, pixels: s32, weight: s32) -> Wn.HANDLE {
 }
 
 theme_paint :: (hwnd: Wn.HWND, message: u32, wp: Wn.WPARAM, lp: Wn.LPARAM) -> s64 #c_call {
+    if message == 0x24 && lp != 0 { // WM_GETMINMAXINFO
+        info := cast(*Desktop_Min_Max) lp;
+        minimum := desktop_min_frame();
+        width := minimum.right-minimum.left;
+        height := minimum.bottom-minimum.top;
+        if info.min_track.x < width info.min_track.x = width;
+        if info.min_track.y < height info.min_track.y = height;
+        return 1;
+    }
+    if message == 0x5 && wp != 1 { // WM_SIZE, excluding SIZE_MINIMIZED
+        desktop_layout();
+        return 1;
+    }
     if message == 0x14 { // WM_ERASEBKGND
         bounds: Wn.RECT;
         Wn.GetClientRect(hwnd, *bounds);
         dc := cast(Wn.HDC) wp;
         fill_rect(dc, *bounds, desktop_theme.canvas);
-        session := Wn.RECT.{16, 55, 1086, 148};
-        watches := Wn.RECT.{16, 160, 546, 438};
-        scans := Wn.RECT.{554, 160, 1086, 438};
-        tools := Wn.RECT.{16, 449, 1086, 611};
-        fill_rect(dc, *session, desktop_theme.card);
-        fill_rect(dc, *watches, desktop_theme.card);
-        fill_rect(dc, *scans, desktop_theme.card);
-        fill_rect(dc, *tools, desktop_theme.card);
+        page := Wn.RECT.{16, 105, bounds.right-14, desktop_output_top(bounds.bottom)-12};
+        fill_rect(dc, *page, desktop_theme.card);
         return 1;
     }
     if message == 0x133 || message == 0x134 || message == 0x138 {
@@ -74,6 +81,8 @@ theme_paint :: (hwnd: Wn.HWND, message: u32, wp: Wn.WPARAM, lp: Wn.LPARAM) -> s6
     if item.kind != 4 return 0; // ODT_BUTTON
     prominent := item.id == cast(u32) Desktop_Action.ATTACH_RUNNING || item.id == cast(u32) Desktop_Action.OPEN ||
                  item.id == cast(u32) Desktop_Action.SET || item.id == cast(u32) Desktop_Action.FIRST;
+    active_tab := item.id == cast(u32) Desktop_Action.TAB_SESSIONS + cast(u32) desktop_current_tab;
+    prominent = prominent || active_tab;
     fill := ifx prominent then desktop_theme.primary else desktop_theme.secondary;
     if (item.state & 1) != 0 fill = desktop_theme.pressed;
     fill_rect(item.dc, *item.bounds, fill);
@@ -89,6 +98,13 @@ theme_paint :: (hwnd: Wn.HWND, message: u32, wp: Wn.WPARAM, lp: Wn.LPARAM) -> s6
 }
 
 #scope_file
+Desktop_Min_Max :: struct {
+    reserved: Wn.POINT;
+    max_size: Wn.POINT;
+    max_position: Wn.POINT;
+    min_track: Wn.POINT;
+    max_track: Wn.POINT;
+}
 Desktop_Draw_Item :: struct {
     kind: u32;
     id: u32;

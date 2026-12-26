@@ -5,10 +5,16 @@ Native_Window :: struct {
     closed: bool;
     commands: [32] u32;
     count: int;
+    command_targets:[32]s64;
+    command_versions:[32]u64;
 }
 
 native_owner: *Native_Window;
 native_paint_hook: #type (hwnd: Wn.HWND, message: u32, wp: Wn.WPARAM, lp: Wn.LPARAM) -> s64 #c_call;
+native_key_hook: #type (message: *Wn.MSG) -> bool;
+native_notify_hook: #type (window:Wn.HWND,wp:Wn.WPARAM,lp:Wn.LPARAM)->s64 #c_call;
+native_external_command_hook:#type (window:Wn.HWND,wp:Wn.WPARAM,lp:Wn.LPARAM)->bool #c_call;
+native_external_dialog_hook:#type (message:*Wn.MSG)->bool;
 
 native_open :: (window: *Native_Window, title: string, width: s32, height: s32, visible := true, resizable := true) -> bool {
     native_owner = window;
@@ -32,10 +38,21 @@ native_open :: (window: *Native_Window, title: string, width: s32, height: s32, 
     return true;
 }
 
+native_enqueue :: (command:u32,target:s64=0,version:u64=0) #no_context {
+    if native_owner==null || native_owner.count>=native_owner.commands.count return;
+    at:=native_owner.count;
+    native_owner.commands[at]=command; native_owner.command_targets[at]=target; native_owner.command_versions[at]=version;
+    native_owner.count+=1;
+}
 native_window_proc :: (hwnd: Wn.HWND, message: u32, wp: Wn.WPARAM, lp: Wn.LPARAM) -> s64 #c_call {
+    if message==0x111 && native_external_command_hook!=null && native_external_command_hook(hwnd,wp,lp) return 0;
     if native_paint_hook != null {
         painted := native_paint_hook(hwnd, message, wp, lp);
         if painted != 0 return painted;
+    }
+    if message==0x4e && native_notify_hook!=null {
+        result:=native_notify_hook(hwnd,wp,lp);
+        if result!=0 return result;
     }
     if native_owner != null {
         if message == 0x10 {
@@ -46,8 +63,7 @@ native_window_proc :: (hwnd: Wn.HWND, message: u32, wp: Wn.WPARAM, lp: Wn.LPARAM
         notification := wp >> 16;
         if message == 0x111 && control >= 100 && (notification == 0 || notification == 1) &&
            native_owner.count < native_owner.commands.count {
-            native_owner.commands[native_owner.count] = control;
-            native_owner.count += 1;
+            native_enqueue(control);
             return 0;
         }
     }
@@ -57,6 +73,8 @@ native_window_proc :: (hwnd: Wn.HWND, message: u32, wp: Wn.WPARAM, lp: Wn.LPARAM
 native_pump :: (keyboard_navigation: Wn.HWND = null) {
     msg: Wn.MSG;
     while Wn.PeekMessageW(*msg, null, 0, 0, 1) != 0 {
+        if native_key_hook != null && native_key_hook(*msg) continue;
+        if native_external_dialog_hook!=null && native_external_dialog_hook(*msg) continue;
         if keyboard_navigation != null && native_dialog_message(keyboard_navigation, *msg) != 0 continue;
         Wn.TranslateMessage(*msg);
         Wn.DispatchMessageW(*msg);

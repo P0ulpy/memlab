@@ -1,6 +1,8 @@
+Scan_Snapshot :: struct { bytes: [] u8; }
+
 Scan_Frame :: struct {
-    snapshot: Region_Snapshot;
-    offsets: [REGION_SIZE] u16;
+    snapshot: Scan_Snapshot;
+    offsets: [..] u32;
     count: int;
 }
 
@@ -8,9 +10,36 @@ Scan_State :: struct {
     field: Value_Type;
     current: Scan_Frame;
     prior: Scan_Frame;
-    initial: Region_Snapshot;
+    initial: Scan_Snapshot;
     started: bool;
     can_undo: bool;
+}
+
+scan_release_frame :: (frame: *Scan_Frame) {
+    free(frame.snapshot.bytes.data);
+    array_free(frame.offsets);
+    frame.*=.{};
+}
+
+scan_clear :: (scan: *Scan_State) {
+    scan_release_frame(*scan.current);
+    scan_release_frame(*scan.prior);
+    free(scan.initial.bytes.data);
+    scan.*=.{};
+}
+
+scan_snapshot :: (region:*Region, snapshot:*Scan_Snapshot) -> bool {
+    if !region_begin(region) return false;
+    defer region_end(region);
+    snapshot.bytes=NewArray(region.published_length,u8);
+    memcpy(snapshot.bytes.data,region.view.bytes.data,region.published_length);
+    return true;
+}
+
+scan_copy_snapshot :: (source:*Scan_Snapshot) -> (result:Scan_Snapshot) {
+    result.bytes=NewArray(source.bytes.count,u8);
+    memcpy(result.bytes.data,source.bytes.data,source.bytes.count);
+    return result;
 }
 
 Scan_Range :: struct {
@@ -88,35 +117,39 @@ parse_filter :: (field: Value_Type, source: string, refine: bool) -> (filter: Sc
     return filter, ok;
 }
 
-scan_begin :: (scan: *Scan_State, field: Value_Type, range: Scan_Range, filter: *Scan_Filter, snapshot: *Region_Snapshot) {
+scan_begin :: (scan: *Scan_State, field: Value_Type, range: Scan_Range, filter: *Scan_Filter, snapshot: *Scan_Snapshot) {
+    scan_clear(scan);
     scan.field = field;
-    scan.current.snapshot = snapshot.*;
+    scan.current.snapshot = scan_copy_snapshot(snapshot);
     scan.current.count = 0;
-    scan.initial = snapshot.*;
+    scan.initial = scan_copy_snapshot(snapshot);
     scan.started = true;
     scan.can_undo = false;
 
     stride := ifx range.stride != 0 then range.stride else value_alignment(field);
     offset := range.first + (stride - range.first % stride) % stride;
-    while offset + field.width <= range.limit {
+    while offset + field.width <= min(range.limit,snapshot.bytes.count) {
         if scan_matches(field, filter, snapshot.bytes.data + offset, null) {
-            scan.current.offsets[scan.current.count] = cast(u16) offset;
+            array_add(*scan.current.offsets,cast(u32)offset);
             scan.current.count += 1;
         }
         offset += stride;
     }
 }
 
-scan_refine :: (scan: *Scan_State, filter: *Scan_Filter, snapshot: *Region_Snapshot) {
+scan_refine :: (scan: *Scan_State, filter: *Scan_Filter, snapshot: *Scan_Snapshot) {
+    scan_release_frame(*scan.prior);
     scan.prior = scan.current;
+    scan.current = .{};
     scan.can_undo = true;
     reference := ifx filter.compare_first then scan.initial.bytes.data else scan.prior.snapshot.bytes.data;
-    scan.current.snapshot = snapshot.*;
+    scan.current.snapshot = scan_copy_snapshot(snapshot);
     scan.current.count = 0;
     for 0..scan.prior.count-1 {
         offset := scan.prior.offsets[it];
-        if scan_matches(scan.field, filter, snapshot.bytes.data + offset, reference + offset) {
-            scan.current.offsets[scan.current.count] = offset;
+        if cast(u64)offset+cast(u64)scan.field.width<=cast(u64)snapshot.bytes.count &&
+           scan_matches(scan.field, filter, snapshot.bytes.data + offset, reference + offset) {
+            array_add(*scan.current.offsets,offset);
             scan.current.count += 1;
         }
     }
@@ -124,7 +157,9 @@ scan_refine :: (scan: *Scan_State, filter: *Scan_Filter, snapshot: *Region_Snaps
 
 scan_undo :: (scan: *Scan_State) -> bool {
     if !scan.can_undo return false;
+    scan_release_frame(*scan.current);
     scan.current = scan.prior;
+    scan.prior = .{};
     scan.can_undo = false;
     return true;
 }

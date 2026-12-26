@@ -1,5 +1,5 @@
 HEX_DIGITS :: "0123456789ABCDEF";
-MAX_VALUE_BYTES :: 256;
+MAX_VALUE_BYTES :: 512;
 
 Value_Kind :: enum { UNSIGNED; SIGNED; FLOAT32; FLOAT64; BITS; BYTES; TEXT; WIDE; }
 Value_Type :: struct {
@@ -48,18 +48,18 @@ parse_unsigned :: (source: string, default_base: u64 = 10) -> u64, bool {
     return n, true;
 }
 
-parse_address :: (source: string, length := 1) -> u64, bool {
+parse_address :: (source: string, length := 1, span: int = REGION_SIZE) -> u64, bool {
     text := trim_space(source);
-    if text == "region" return REGION_BASE, true;
+    if text == "region" return REGION_BASE, address_fits_span(REGION_BASE,length,span);
     from_base := text.count > 7 && slice(text, 0, 7) == "region+";
     if from_base text = slice(text, 7, text.count - 7);
     address, ok := parse_unsigned(text, 16);
     if !ok return 0, false;
     if from_base {
-        if address >= REGION_SIZE return 0, false;
+        if address >= cast(u64)span return 0, false;
         address += REGION_BASE;
     }
-    return address, address_fits(address, length);
+    return address, address_fits_span(address, length,span);
 }
 
 show_address :: (address: u64) -> string {

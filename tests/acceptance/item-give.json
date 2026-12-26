@@ -1,0 +1,27 @@
+{
+  "name": "Unmodified Hexinton table gives four Smithing Stone [3] to Cinder Hollow",
+  "status": "implemented-awaiting-off-host-native-validation",
+  "command": "jaic build.jai - test item-give",
+  "portable_command": "bin/memlab-tasks.exe test item-give",
+  "native_abi_module": "standalone-souls/bin/eldenring.exe (game-owned DLL image, not the original game)",
+  "target": "standalone-souls/bin/cinder-hollow.exe",
+  "attachment": "native process PID, not published-session token",
+  "table": "real-tables/eldenring_all-in-one_Hexinton-v8.0.4.CT",
+  "table_sha256": "B083AAFA642051003DA8ED4AA7495A0619FC1680651B093D7F9E7B7AC0829E2D",
+  "runtime": "Lua 5.3 (original initializer uses native Lua 5.3 bitwise syntax)",
+  "enable_record_ids": [1337092247, 1337049967, 1337316887, 601064, 1337212878],
+  "item": {"name": "Smithing Stone [3]", "goods_id_decimal": 10102, "type": 4, "packed_id_hex": "40002776", "quantity": 4},
+  "action": "Use original ItemGib controls and ItemGib_CEPanel3Click; do not replace the script or call a fixture-only grant command",
+  "original_call": {"buffer": "itembuffer", "id_address": "itembuffer+24", "quantity_address": "itembuffer+28", "function": "itemgib", "game_function": "AddItemFunc", "context_signature": "InventoryAccessor"},
+  "pass_requires": [
+    "Fresh standalone game has zero Smithing Stone [3]",
+    "Start game before MemLab and attach its existing PID",
+    "Enable the original initialization and ItemGib scripts without errors",
+    "Select Smithing Stone [3], set quantity to four, activate original Give action",
+    "Game-owned inventory reports exactly four, not merely an edited request buffer",
+    "Disable scripts and retain the four inventory items",
+    "Repeat Give once and observe eight, not a hardcoded four",
+    "A fresh game resets to zero; source CT hash is unchanged"
+  ],
+  "not_evidence": ["table imports", "Lua syntax passes", "AA fixture passes", "published fields change", "itembuffer contains quantity four"]
+}

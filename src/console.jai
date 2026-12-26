@@ -119,6 +119,19 @@ literal_text :: (text: string) -> string {
     return builder_to_string(*builder,, temp);
 }
 
+literal_script :: (text: string) -> string {
+    builder: String_Builder;
+    for text {
+        if it == #char "\\" append(*builder, "\\\\");
+        else if it == #char "\n" append(*builder, "\\n");
+        else if it == #char "\r" append(*builder, "\\r");
+        else if it == #char "\t" append(*builder, "\\t");
+        else if it < 32 || it == 127 print(*builder, "\\x%", formatInt(it, 16, 2));
+        else append(*builder, it);
+    }
+    return builder_to_string(*builder,, temp);
+}
+
 #scope_file
 #import "Basic";
 S :: #import "String";

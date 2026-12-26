@@ -1,11 +1,18 @@
-MAX_WATCHES :: 512;
-MAX_POINTER_OFFSETS :: 16;
-MAX_SEARCH_HOPS :: 4;
+MAX_WATCHES :: 16384;
+MAX_POINTER_OFFSETS :: 32;
+MAX_SEARCH_HOPS :: 8;
 MAX_FOUND_PATHS :: 50;
 
 Watch_Path :: struct {
     base: u64;
+    process: bool;
+    bind_on_attach: bool;
+    module: string;
+    expression:bool;
+    module_offset: u64;
+    module_subtract: bool;
     offsets: [MAX_POINTER_OFFSETS] s32;
+    expressions:[MAX_POINTER_OFFSETS]string;
     count: int;
 }
 
@@ -18,6 +25,7 @@ Watch :: struct {
     field: Value_Type;
     freeze: Freeze_Mode;
     fixed: Value_Buffer;
+    freeze_error: bool;
 }
 
 Watch_List :: struct {
@@ -30,20 +38,35 @@ watch_add :: (list: *Watch_List, watch: Watch) -> u64, bool {
     item := watch;
     item.id = list.next_id;
     item.label = copy_string(watch.label);
+    item.path.module = copy_string(watch.path.module);
+    for 0..watch.path.count-1 item.path.expressions[it]=copy_string(watch.path.expressions[it]);
     array_add(*list.items, item);
     list.next_id += 1;
     return item.id, true;
 }
 
-watch_find :: (list: *Watch_List, id: u64) -> *Watch {
-    for *item: list.items if item.id == id return item;
-    return null;
+// IDs stay sorted: append assigns increasing IDs; removal preserves order.
+watch_index :: (list:*Watch_List,id:u64)->int {
+    first:=0; last:=list.items.count;
+    while first<last {
+        middle:=first+(last-first)/2;
+        if list.items[middle].id<id first=middle+1;
+        else last=middle;
+    }
+    if first<list.items.count && list.items[first].id==id return first;
+    return -1;
 }
-
+watch_find :: (list:*Watch_List,id:u64)->*Watch {
+    index:=watch_index(list,id);
+    if index<0 return null;
+    return *list.items[index];
+}
 watch_remove :: (list: *Watch_List, id: u64) -> bool {
     for *item: list.items {
         if item.id != id continue;
         free(item.label);
+        free(item.path.module);
+        for 0..item.path.count-1 free(item.path.expressions[it]);
         array_ordered_remove_by_index(*list.items, it_index);
         return true;
     }
@@ -51,7 +74,11 @@ watch_remove :: (list: *Watch_List, id: u64) -> bool {
 }
 
 watch_deinit :: (list: *Watch_List) {
-    for list.items free(it.label);
+    for list.items {
+        free(it.label);
+        free(it.path.module);
+        for index:0..it.path.count-1 free(it.path.expressions[index]);
+    }
     array_free(list.items);
 }
 
@@ -68,42 +95,57 @@ parse_offset :: (source: string) -> s32, bool {
     return cast,no_check(s32) magnitude, true;
 }
 
-find_pointer_paths :: (snapshot: *Region_Snapshot, target: u64, depth: int, max_offset: s64) -> int {
+find_pointer_paths :: (snapshot: *Scan_Snapshot, target: u64, depth: int, max_offset: s64) -> int {
     search := Pointer_Search.{hop_limit = depth, max_offset = max_offset};
+    defer array_free(search.slots);
     search.addresses[0] = target;
-    for 0..(REGION_SIZE / 8)-1 {
+    for 0..(snapshot.bytes.count / 8)-1 {
         start := it * 8;
         value := read_le(snapshot.bytes.data + start, 8);
-        if !address_fits(value, 1) continue;
-        search.slots[search.slot_count] = .{address = REGION_BASE + cast(u64) start, value = value};
+        if !address_fits_span(value,1,snapshot.bytes.count) continue;
+        array_add(*search.slots,.{address = REGION_BASE + cast(u64) start, value = value});
         search.slot_count += 1;
     }
     search_pointers(*search, 0);
     return search.found;
 }
 
-resolve_watch :: (watch: *Watch, bytes: *u8) -> (address: u64, ok: bool) {
+resolve_watch :: (watch: *Watch, bytes: *u8, span: int = REGION_SIZE, region:*Region=null) -> (address: u64, ok: bool) {
     address = watch.path.base;
     // Cheat tables store offsets last hop first. Every intermediate read and
     // its source pointer must stay within the published logical region.
     index := watch.path.count;
     while index > 0 {
         index -= 1;
-        if !address_fits(address, 8) return 0, false;
+        if !address_fits_span(address, 8, span) return 0, false;
         pointer := read_le(bytes + (address - REGION_BASE), 8);
-        if !address_fits(pointer, 1) return 0, false;
-        resolved := cast(s64) pointer + watch.path.offsets[index];
+        if !address_fits_span(pointer, 1, span) return 0, false;
+        offset,valid_offset:=watch_offset(watch,index,region);
+        if !valid_offset return 0,false;
+        resolved := cast(s64) pointer + offset;
         if resolved < REGION_BASE return 0, false;
         address = cast(u64) resolved;
     }
-    return address, address_fits(address, watch.field.width);
+    return address, address_fits_span(address, max(1,watch.field.width), span);
+}
+
+published_read_watch :: (item: *Watch, region: *Region, value: *Value_Buffer) -> u64, bool {
+    if !region_begin(region) return 0,false;
+    defer region_end(region);
+    address,ok := resolve_watch(item,region.view.bytes.data,region.published_length,region);
+    if !ok return 0,false;
+    source:=region.view.bytes.data+(address-REGION_BASE);
+    memcpy(value.bytes.data,source,item.field.width);
+    return address,true;
 }
 
 write_watch :: (item: *Watch, region: *Region, value: *Value_Buffer) -> bool {
+    if item.path.process return process_write_watch(item, region, value);
+    if region.process != null return false;
     if !region_begin(region) return false;
     defer region_end(region);
     bytes := region.view.bytes.data;
-    address, ok := resolve_watch(item, bytes);
+    address, ok := resolve_watch(item, bytes,region.published_length,region);
     if !ok return false;
     target := bytes + (address - REGION_BASE);
     write_value(item.field, target, value.bytes.data);
@@ -114,39 +156,59 @@ write_watch :: (item: *Watch, region: *Region, value: *Value_Buffer) -> bool {
 watch_freeze :: (item: *Watch, region: *Region, mode: Freeze_Mode) -> bool {
     if mode == .OFF {
         item.freeze = .OFF;
+        item.freeze_error = false;
         return true;
     }
     if mode != .EXACT && !is_numeric(item.field.kind) return false;
+    if item.path.process {
+        source: Value_Buffer;
+        _, ok := process_read_watch(item, region, *source);
+        if !ok return false;
+        if mode != .EXACT {
+            _, ordered := compare_value(item.field, source.bytes.data, source.bytes.data);
+            if !ordered return false;
+        }
+        item.fixed = source;
+        item.freeze = mode;
+        item.freeze_error = false;
+        return true;
+    }
+    if region.process != null return false;
     if !region_begin(region) return false;
     defer region_end(region);
     bytes := region.view.bytes.data;
-    address, ok := resolve_watch(item, bytes);
+    address, ok := resolve_watch(item, bytes,region.published_length,region);
     if !ok return false;
     source := bytes + (address - REGION_BASE);
     if mode != .EXACT {
         _, ordered := compare_value(item.field, source, source);
         if !ordered return false;
     }
-    for 0..item.field.width-1 item.fixed.bytes[it] = source[it];
+    memcpy(item.fixed.bytes.data,source,item.field.width);
     item.freeze = mode;
     return true;
 }
 
 enforce_freezes :: (list: *Watch_List, region: *Region) {
+    if region.process != null {
+        process_enforce_freezes(list, region);
+        return;
+    }
     any := false;
     for *item: list.items {
-        if item.freeze == .OFF continue;
+        if item.freeze == .OFF || item.path.process || item.field.width==0 continue;
         any = true;
         break;
     }
     if !any || !region_begin(region) return;
     defer region_end(region);
 
-    occupied: [REGION_SIZE] u8;
+    occupied := NewArray(region.published_length,u8);
+    defer free(occupied.data);
     bytes := region.view.bytes.data;
     for *item: list.items {
-        if item.freeze == .OFF continue;
-        address, ok := resolve_watch(item, bytes);
+        if item.freeze == .OFF || item.path.process || item.field.width==0 continue;
+        address, ok := resolve_watch(item, bytes,region.published_length,region);
         if !ok continue;
         offset := cast(int) (address - REGION_BASE);
         target := bytes + offset;
@@ -161,7 +223,7 @@ enforce_freezes :: (list: *Watch_List, region: *Region) {
             direction, ordered := compare_value(item.field, target, item.fixed.bytes.data);
             allowed := (item.freeze == .MIN && direction >= 0) || (item.freeze == .MAX && direction <= 0);
             if ordered && allowed {
-                for 0..item.field.width-1 item.fixed.bytes[it] = target[it];
+                memcpy(item.fixed.bytes.data,target,item.field.width);
                 continue;
             }
         }
@@ -178,7 +240,7 @@ Pointer_Slot :: struct {
 }
 
 Pointer_Search :: struct {
-    slots: [REGION_SIZE / 8] Pointer_Slot;
+    slots: [..] Pointer_Slot;
     slot_count: int;
     addresses: [MAX_SEARCH_HOPS + 1] u64;
     offsets: [MAX_SEARCH_HOPS] s64;
