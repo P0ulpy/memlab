@@ -1,9 +1,10 @@
 # MemLab
 
-MemLab is a Windows memory inspector with a Jai backend, a desktop GUI, and a
-command-line interface. It reads and edits a 4 KiB data region another program
-explicitly publishes. Each included demo is a separate native executable, so
-scans, writes, and freezes operate across real processes.
+MemLab is a Windows memory inspector with a native Win32 desktop interface and
+a command-line interface, both written in Jai. It reads and edits a 4 KiB data
+region another program explicitly publishes. The ten original 3D games use
+native [WGL/OpenGL contexts](https://learn.microsoft.com/en-us/windows/win32/api/wingdi/nf-wingdi-wglcreatecontext)
+and depth-tested procedural meshes. Each game is a separate executable.
 
 MemLab is not a Cheat Engine replacement. It cannot attach by PID, read or write
 arbitrary process memory, inject code, or run Auto Assembler or Lua. Cheat tables
@@ -15,32 +16,29 @@ From the project directory, with `jaic` on `PATH`:
 
 ```powershell
 jaic build.jai
-powershell.exe -NoProfile -STA -File .\MemLab.ps1
+.\bin\memlab.exe --gui
 ```
 
-1. In **Live demos**, choose a demo and click **Launch and load table**.
-2. In **Cheat table**, double-click a watch to edit its live value. Choose a
-   freeze mode and click **Apply** to hold or constrain it.
-3. Go back to **Live demos** and click **Advance demo** to see how your edits
-   affect the simulation. **Relocate pointer** changes the target of the
-   indirect watch. **Auto advance** repeats the simulation step.
+Start a game separately from the [standalone games project](games/README.md).
+In MemLab, click **Find sessions**, select the publisher by name and PID, then
+click **Attach selected**. Use **Open table** to load a matching table from
+[games/tables](games/tables). The watch list shows each live value alongside its
+type and freeze state. Select a watch to see its resolved address and prefill
+**Edit value**. Enter a new value and click **Apply**, or click **Read live** to
+replace your draft with a fresh reading. Background refresh never replaces the
+draft for the selected watch. **Rename** uses the text in the same editor.
+Attachment does not load a table, and closing MemLab
+does not close the publisher. You can also attach by pasting a session token.
 
-| Demo | Native executable | Table | Try editing |
-|---|---|---|---|
-| Training Lab | `bin/memlab-demo.exe` | [demo.CT](examples/demo.CT) | Health and gold |
-| Survey Rover | `bin/memlab-rover.exe` | [rover.CT](examples/rover.CT) | Battery, samples, and telemetry flags |
-| Parts Workshop | `bin/memlab-workshop.exe` | [workshop.CT](examples/workshop.CT) | Stock, parts, temperature, and name |
-
-Pass `-Demo Training`, `-Demo Rover`, or `-Demo Workshop` to the launcher to skip
-the demo picker. The GUI stops the demo it launched when you close the window.
-To work with a separately launched publisher, paste its session token into the
-top bar and click **Attach**.
-
-**Open table** replaces the watch list; **Append table** keeps existing watches.
-**Save as** saves watch definitions, not a snapshot of live values, and does not
-overwrite an existing file. **Scan** exposes initial and refinement modes,
-range, stride, and undo. **Memory** provides typed read/write, hex dumps, and
-pointer search. No command-line interaction is needed inside the desktop app.
+The GUI's **Open** replaces the watch list; **Append** keeps the existing
+watches. **Save as** saves watch definitions to a new file, not live values.
+For scans, select a type and choose a **Filter** such as `exact`, `between`, or
+`changed`. Put filter arguments in **Scan value(s)**; **Value / name** is kept
+separate for watch and memory edits. For `between`, enter two numbers
+separated by a space. **Apply scan range** uses **Address** as the start and
+**Range end** as the inclusive end. **Add pointer** uses **Address** as the
+base and **Value / name** for comma-separated offsets in final-hop-first order.
+The **Command** box accepts the same commands as the CLI.
 
 ## Command-line walkthrough
 
@@ -48,7 +46,10 @@ From the project directory on Windows with `jaic` on `PATH`:
 
 ```powershell
 jaic build.jai
-.\bin\memlab-demo.exe
+Push-Location games
+jaic build.jai
+Pop-Location
+.\games\bin\memlab-demo.exe
 ```
 
 In another terminal, pass the **Session** token printed by the demo:
@@ -74,7 +75,7 @@ Type `show` there to see health return to 250 after the next freeze tick. Use
 For table and pointer exploration, start a fresh inspector session and run:
 
 ```text
-load examples/demo.CT
+load games/tables/demo.CT
 watches
 get 2
 find-pointers region
@@ -120,6 +121,11 @@ overwriting an existing table. Neither `load` nor `save` writes to the region.
 
 ## Cheat table compatibility
 
+Static hexadecimal address expressions such as `region + 70` and
+`10000090 - 10` are accepted when the base and result stay in the published
+region. The import summary distinguishes unmapped addresses, invalid records,
+unsupported types, and skipped scripts.
+
 The importer reads the [Cheat Engine XML format](https://wiki.cheatengine.org/index.php?title=Cheat_Engine:Cheat_Tables).
 It supports numeric, bitfield, string, byte-array, and pointer records whose
 addresses are in the published block. Saved tables contain data records and
@@ -130,7 +136,7 @@ not expected to work unchanged. A table load makes no changes if parsing fails.
 
 ## Publish your own data
 
-The publisher API is in [region.jai](src/region.jai); see [demo.jai](src/demo.jai)
+The standalone publisher API is in [region.jai](games/src/region.jai); see [demo.jai](games/src/demo.jai)
 for a working example. A publisher allocates the region, initializes it, and
 explicitly shares its token. It accesses the payload under `region_begin` /
 `region_end` and calls `region_close` on exit. Use the fixed logical base when
@@ -141,11 +147,16 @@ region. The inspector does not open a handle to the publisher process.
 
 ```powershell
 jaic build.jai
+Push-Location games
+jaic build.jai
+Pop-Location
 .\tests\integration.ps1
-powershell.exe -NoProfile -STA -File .\MemLab.ps1 -SmokeTest
+.\tests\games.ps1
 ```
 
 The test starts the two executables, checks live scans, typed writes, all three
 freeze modes, pointer discovery and relocation, `.CT` round-trips, rejection of
 malformed tables and out-of-range edits, and disconnect on publisher exit.
-The GUI smoke test exercises the WPF controls against all three native demos.
+The game suite exercises native GUI command dispatch, verifies rendered depth
+in every game, and tests table edits, independent bit flags, pause/resume, and
+both pointer paths across all ten game processes.

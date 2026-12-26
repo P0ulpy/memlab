@@ -1,7 +1,7 @@
 $ErrorActionPreference = 'Stop'
 $root = (Resolve-Path (Join-Path $PSScriptRoot '..')).Path
 $scratch = Join-Path $root ('bin/integration-' + [Guid]::NewGuid().ToString('N'))
-$demoExe = Join-Path $root 'bin/memlab-demo.exe'
+$demoExe = Join-Path $root 'games/bin/memlab-demo.exe'
 $inspectorExe = Join-Path $root 'bin/memlab.exe'
 $processes = [System.Collections.Generic.List[System.Diagnostics.Process]]::new()
 
@@ -130,7 +130,7 @@ try {
     $null = Invoke-Line $tool 'get 3' '0x10000004 via 0x10000040 \(2 hops\).* = 40'
     $null = Invoke-Line $tool 'pointer u32 region+40 -4,0 Negative-offset' '^Added watch #4'
     $null = Invoke-Line $tool 'get 4' '0x10000000 via 0x10000040 \(2 hops\).* = 403'
-    $null = Invoke-Line $tool 'load examples/demo.CT' '^Loaded 6 data watches; skipped 0 .*0 script.*flattened 1'
+    $null = Invoke-Line $tool 'load games/tables/demo.CT' '^Loaded 6 data watches; skipped 0 .*0 script.*flattened 1'
     $null = Invoke-Line $tool 'get 5' 'Health & stamina.*u32 = 403'
     $null = Invoke-Line $tool 'get 6' 'Current stat.*0x10000004.*u32 = 40'
     $null = Invoke-Line $tool 'get 7' 'Speed.*f32 = 1\.5'
@@ -151,11 +151,11 @@ try {
       <Description><![CDATA["Signed & hex"]]></Description>
       <VariableType>2 Bytes</VariableType><ShowAsSigned>1</ShowAsSigned><ShowAsHex>1</ShowAsHex>
       <LastState Value="1" Activated="1" />
-      <Address>10000070</Address>
+      <Address>region + 70</Address>
     </CheatEntry>
     <CheatEntry>
       <Description>"Wide &#x03A9; label"</Description><VariableType>String</VariableType>
-      <Length>8</Length><Unicode>1</Unicode><Address>10000080</Address>
+      <Length>8</Length><Unicode>1</Unicode><Address>10000090 - 10</Address>
     </CheatEntry>
     <CheatEntry>
       <Description>"Cross-byte flags"</Description><VariableType>Binary</VariableType>
@@ -166,12 +166,12 @@ try {
       <Description>"Ignored assembler"</Description><VariableType>Auto Assembler Script</VariableType>
       <AssemblerScript>Inert test fixture</AssemblerScript>
     </CheatEntry>
-    <CheatEntry><VariableType>Byte</VariableType><Address>20000000</Address></CheatEntry>
+    <CheatEntry><VariableType>Byte</VariableType><Address>10000FFF + 1</Address></CheatEntry>
   </CheatEntries>
   <LuaScript>Inert test fixture</LuaScript>
 </CheatTable>
 '@ | Set-Content -LiteralPath $ignored -Encoding Unicode
-    $null = Invoke-Line $tool ('load "' + $ignored + '"') '^Loaded 3 data watches; skipped 1 .*2 script'
+    $null = Invoke-Line $tool ('load "' + $ignored + '"') '^Loaded 3 data watches; skipped 1 .*2 script.*1 unmapped address'
     $null = Invoke-Line $tool 'get 11' 'Signed & hex.*i16 = 0x0000'
     $null = Invoke-Line $tool 'set 11 -32768' '^Wrote 0x8000'
     $null = Invoke-Line $tool 'peek i16 region+70' '= -32768$'

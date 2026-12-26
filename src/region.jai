@@ -24,49 +24,8 @@ Region_Snapshot :: struct {
     bytes: [REGION_SIZE] u8;
 }
 
-// Returns a 32-character token stored in the caller's allocator. The caller
-// should initialize its payload under region_begin/region_end before sharing it.
-region_publish :: (region: *Region) -> token: string, ok: bool {
-    key, made_key := new_token();
-    if !made_key return "", false;
-    defer free(key);
-
-    // Acquire every object before publishing the header. Reusing an existing
-    // name, however unlikely, is an error rather than adopting that object.
-    ready := false;
-    defer if !ready region_close(region);
-
-    mutex_name := region_object_name(key, "-lock");
-    region.mutex = CreateMutexW(null, 1, mutex_name.data);
-    if region.mutex == null || W.GetLastError() == W.ERROR_ALREADY_EXISTS return "", false;
-    defer region_end(region);
-
-    mapping_name := region_object_name(key, "-data");
-    region.mapping = W.CreateFileMappingW(W.INVALID_HANDLE_VALUE, null, W.PAGE_READWRITE,
-                                         0, size_of(Region_View), mapping_name.data);
-    if region.mapping == null || W.GetLastError() == W.ERROR_ALREADY_EXISTS return "", false;
-    region.view = cast(*Region_View) W.MapViewOfFile(region.mapping, W.FILE_MAP_WRITE, 0, 0, size_of(Region_View));
-    if region.view == null return "", false;
-
-    region.online_name = region_object_name(key, "-online");
-    region.online = W.CreateEventW(null, 1, 1, region.online_name.data);
-    if region.online == null return "", false;
-    if W.GetLastError() == W.ERROR_ALREADY_EXISTS {
-        W.CloseHandle(region.online);
-        region.online = null;
-        return "", false;
-    }
-
-    region.view.magic = REGION_MAGIC;
-    region.view.version = 1;
-    region.view.length = REGION_SIZE;
-    ready = true;
-    return copy_string(key), true;
-}
-
 region_connect :: (region: *Region, token: string) -> bool {
-    if token.count != 32 return false;
-    for token if hex_digit(it) < 0 return false;
+    if !valid_region_token(token) return false;
 
     ready := false;
     defer if !ready region_close(region);
@@ -82,6 +41,12 @@ region_connect :: (region: *Region, token: string) -> bool {
     if !region_begin(region) return false;
     region_end(region);
     ready = true;
+    return true;
+}
+
+valid_region_token :: (token: string) -> bool {
+    if token.count != 32 return false;
+    for token if hex_digit(it) < 0 return false;
     return true;
 }
 
@@ -145,7 +110,7 @@ address_fits :: (address: u64, length: int) -> bool {
 region_object_name :: (token: string, suffix: string) -> (wide: [80] u16) {
     prefix :: "Local\\MemLab-v1-";
     for prefix wide[it_index] = cast(u16) it;
-    for token wide[prefix.count + it_index] = cast(u16) it;
+    for token wide[prefix.count + it_index] = cast(u16) HEX_DIGITS[hex_digit(it)];
     for suffix wide[prefix.count + token.count + it_index] = cast(u16) it;
     return wide;
 }
@@ -172,7 +137,6 @@ kernel32 :: #system_library "kernel32";
 ole32 :: #system_library "ole32";
 
 CoCreateGuid :: (guid: *W.GUID) -> s32 #foreign ole32;
-CreateMutexW :: (attributes: *void, initial_owner: s32, name: *u16) -> W.HANDLE #foreign kernel32;
 OpenMutexW :: (desired_access: u32, inherit: s32, name: *u16) -> W.HANDLE #foreign kernel32;
 ReleaseMutex :: (mutex: W.HANDLE) -> s32 #foreign kernel32;
 OpenEventW :: (desired_access: u32, inherit: s32, name: *u16) -> W.HANDLE #foreign kernel32;

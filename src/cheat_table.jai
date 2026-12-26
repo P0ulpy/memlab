@@ -3,6 +3,9 @@ MAX_TABLE_BYTES :: 4 * 1024 * 1024;
 Loaded_Table :: struct {
     watches: [..] Watch;
     skipped: int;
+    invalid_records: int;
+    unsupported_types: int;
+    unavailable_addresses: int;
     scripts: int;
     groups: int;
 }
@@ -62,9 +65,12 @@ read_table :: (path: string, table: *Loaded_Table) -> string {
         }
         field, supported := table_type(entry, kind);
         required_width := ifx entry.path.count > 0 then 8 else field.width;
-        address, valid_address := parse_address(address_text, required_width);
+        address, valid_address := table_address(address_text, required_width);
         if entry.invalid || !supported || !valid_address {
             table.skipped += 1;
+            if entry.invalid table.invalid_records += 1;
+            else if !supported table.unsupported_types += 1;
+            else table.unavailable_addresses += 1;
             continue;
         }
         entry.path.base = address;
@@ -73,6 +79,25 @@ read_table :: (path: string, table: *Loaded_Table) -> string {
         array_add(*table.watches, .{label = label, path = entry.path, field = field});
     }
     return "";
+}
+
+// Only static hexadecimal arithmetic within the published region is supported.
+table_address :: (source: string, width: int) -> u64, bool {
+    text := trim_space(source);
+    split := 0;
+    while split < text.count && text[split] != #char "+" && text[split] != #char "-" split += 1;
+    if split == text.count return parse_address(text, width);
+    base_text := trim_space(slice(text, 0, split));
+    base: u64 = REGION_BASE;
+    if base_text != "region" {
+        ok: bool;
+        base, ok = parse_unsigned(base_text, 16);
+        if !ok || !address_fits(base, 1) return 0, false;
+    }
+    offset, ok := parse_unsigned(trim_space(slice(text, split + 1, text.count - split - 1)), 16);
+    if !ok || offset >= REGION_SIZE return 0, false;
+    address := ifx text[split] == #char "+" then base + offset else base - offset;
+    return address, address_fits(address, width);
 }
 
 render_table :: (list: *Watch_List) -> string {

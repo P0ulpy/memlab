@@ -210,7 +210,7 @@ search_pointers :: (search: *Pointer_Search, hop: int) {
             }
             print(*offsets, "%", formatInt(magnitude, 16));
         }
-        print("  %  offsets=%\n", show_address(candidate.address), builder_to_string(*offsets,, temp));
+        report("  %  offsets=%\n", show_address(candidate.address), builder_to_string(*offsets,, temp));
         search.found += 1;
         if hop + 1 < search.hop_limit search_pointers(search, hop + 1);
     }

@@ -9,6 +9,9 @@ W :: #import "Windows";
 #load "scan.jai";
 #load "watch.jai";
 #load "cheat_table.jai";
+#load "native_window.jai";
+#load "desktop.jai";
+#load "desktop_theme.jai";
 
 Inspector :: struct {
     gate: T.Mutex;
@@ -26,8 +29,10 @@ main :: () {
 
 run_inspector :: () -> s32 {
     args := get_command_line_arguments();
-    if args.count > 2 || (args.count == 2 && args[1] == "--help") {
-        print("Usage: memlab [session-token]\n");
+    desktop := args.count >= 2 && (args[1] == "--gui" || args[1] == "--gui-test");
+    max_args := ifx desktop && args[1] == "--gui-test" then 3 else 2;
+    if args.count > max_args || (args.count == 2 && args[1] == "--help") {
+        print("Usage: memlab [session-token | --gui]\n");
         command_help();
         return ifx args.count > 2 then cast(s32) 2 else 0;
     }
@@ -37,7 +42,7 @@ run_inspector :: () -> s32 {
     defer T.destroy(*app.gate);
     defer region_close(*app.region);
     defer watch_deinit(*app.watches);
-    if args.count == 2 && !attach(*app, args[1]) {
+    if args.count == 2 && !desktop && !attach(*app, args[1]) {
         print("Error: session unavailable; start a publisher and copy its token.\n", to_standard_error = true);
         return 1;
     }
@@ -62,6 +67,7 @@ run_inspector :: () -> s32 {
         T.thread_deinit(*worker);
     }
 
+    if desktop return desktop_main(*app, args[1] == "--gui-test", ifx args.count == 3 then args[2] else "");
     input := open_input();
     if input.interactive print("MemLab | Type help for commands.\n");
     had_error := false;
@@ -111,19 +117,17 @@ run_command :: (app: *Inspector, command: string, arguments: string) -> string {
     defer T.unlock(*app.gate);
 
     if command == {
-    case "gui-sync";
-        print("@memlab/end\n");
     case "help";
         command_help();
     case "attach";
         if !attach(app, line) return "session unavailable; start a publisher and copy its token";
     case "detach";
         detach(app);
-        print("Detached.\n");
+        report("Detached.\n");
     case "status";
         live := region_begin(*app.region);
         if live region_end(*app.region);
-        print("Session: % | watches=% | scan=%\n", ifx live then "online" else "offline",
+        report("Session: % | watches=% | scan=%\n", ifx live then "online" else "offline",
               app.watches.items.count, ifx app.scan.started then "active" else "none");
     case "range";
         if line == "all" {
@@ -136,7 +140,7 @@ run_command :: (app: *Inspector, command: string, arguments: string) -> string {
             app.range.first = cast(int) (start - REGION_BASE);
             app.range.limit = cast(int) (stop - REGION_BASE) + 1;
         }
-        print("Next initial scan range: % through %.\n",
+        report("Next initial scan range: % through %.\n",
               show_address(REGION_BASE + cast(u64) app.range.first),
               show_address(REGION_BASE + cast(u64) app.range.limit - 1));
     case "stride";
@@ -147,25 +151,23 @@ run_command :: (app: *Inspector, command: string, arguments: string) -> string {
             if !valid || stride == 0 || stride > REGION_SIZE return "usage: stride <1..4096> | auto";
             app.range.stride = cast(int) stride;
         }
-        print("Next initial scan stride: %.\n", ifx app.range.stride == 0 then "auto" else tprint("%", app.range.stride));
+        report("Next initial scan stride: %.\n", ifx app.range.stride == 0 then "auto" else tprint("%", app.range.stride));
     case "scan"; #through;
     case "next";
         return perform_scan(app, line, command == "next");
     case "undo";
         if !scan_undo(*app.scan) return "no refinement to undo";
-        print("Matches: %\n", app.scan.current.count);
+        report("Matches: %\n", app.scan.current.count);
     case "reset";
         app.scan.started = false;
         app.scan.can_undo = false;
-        print("Scan cleared.\n");
-    case "gui-results"; #through;
-    case "gui-watches"; #through;
+        report("Scan cleared.\n");
     case "results"; #through;
     case "watches";
         page, valid := parse_page(line);
         if !valid return "page syntax: [start-row] [1..100]; rows are one-based";
-        if command == "results" || command == "gui-results" return list_results(app, page, command == "gui-results");
-        list_watches(app, page, command == "gui-watches");
+        if command == "results" return list_results(app, page);
+        list_watches(app, page);
     case "peek"; #through;
     case "poke"; #through;
     case "watch"; #through;
@@ -197,7 +199,7 @@ attach :: (app: *Inspector, token: string) -> bool {
     if !region_connect(*connected, token) return false;
     detach(app);
     app.region = connected;
-    print("Attached to published region %-% (% bytes).\n",
+    report("Attached to published region %-% (% bytes).\n",
           show_address(REGION_BASE), show_address(REGION_BASE + REGION_SIZE - 1), REGION_SIZE);
     return true;
 }
@@ -225,7 +227,7 @@ perform_scan :: (app: *Inspector, arguments: string, refine: bool) -> string {
     if !region_snapshot(*app.region, *snapshot) return "published region unavailable";
     if refine scan_refine(*app.scan, *filter, *snapshot);
     else scan_begin(*app.scan, field, app.range, *filter, *snapshot);
-    print("Matches: %\n", app.scan.current.count);
+    report("Matches: %\n", app.scan.current.count);
     return "";
 }
 
@@ -243,33 +245,39 @@ parse_page :: (arguments: string) -> (page: Page, ok: bool) {
     return page, true;
 }
 
-list_results :: (app: *Inspector, page: Page, structured := false) -> string {
+list_results :: (app: *Inspector, page: Page) -> string {
     if !app.scan.started return "no scan yet";
     snapshot: Region_Snapshot;
     if !region_snapshot(*app.region, *snapshot) return "published region unavailable";
     frame := *app.scan.current;
     count := min(page.start + page.count, frame.count);
-    print("Matches: %\n", frame.count);
+    report("Matches: %\n", frame.count);
     for page.start..count-1 {
         offset := frame.offsets[it];
         address := show_address(REGION_BASE + cast(u64) offset);
         live := format_value(app.scan.field, snapshot.bytes.data + offset);
         saved := format_value(app.scan.field, frame.snapshot.bytes.data + offset);
-        if structured print("@result\t%\t%\t%\t%\n", it + 1, address, live, saved);
-        else print("  %  %  live=%  scan=%\n", it + 1, address, live, saved);
+        report("  %  %  live=%  scan=%\n", it + 1, address, live, saved);
     }
     return "";
 }
 
-list_watches :: (app: *Inspector, page: Page, structured := false) {
+list_watches :: (app: *Inspector, page: Page) {
     snapshot: Region_Snapshot;
     live := region_snapshot(*app.region, *snapshot);
-    print("Watches: %\n", app.watches.items.count);
+    report("Watches: %\n", app.watches.items.count);
     count := min(page.start + page.count, app.watches.items.count);
-    for page.start..count-1 print_watch(*app.watches.items[it], *snapshot, live, structured);
+    for page.start..count-1 print_watch(*app.watches.items[it], *snapshot, live);
 }
 
-print_watch :: (item: *Watch, snapshot: *Region_Snapshot, live: bool, structured := false) {
+print_watch :: (item: *Watch, snapshot: *Region_Snapshot, live: bool) {
+    value, address, _ := watch_readout(item, snapshot, live);
+    name := literal_text(item.label);
+    if item.path.count != 0 address = tprint("% via % (% hops)", address, show_address(item.path.base), item.path.count);
+    report("  #%  %  %  % = %  [%]\n", item.id, name, address, type_name(item.field), value, item.freeze);
+}
+
+watch_readout :: (item: *Watch, snapshot: *Region_Snapshot, live: bool) -> string, string, bool {
     value := "(offline)";
     address := show_address(item.path.base);
     if live {
@@ -277,13 +285,10 @@ print_watch :: (item: *Watch, snapshot: *Region_Snapshot, live: bool, structured
         value = "(unresolved)";
         if ok {
             address = show_address(resolved);
-            value = format_value(item.field, snapshot.bytes.data + (resolved - REGION_BASE));
+            return format_value(item.field, snapshot.bytes.data + (resolved - REGION_BASE)), address, true;
         }
     }
-    name := literal_text(item.label);
-    if item.path.count != 0 address = tprint("% via % (% hops)", address, show_address(item.path.base), item.path.count);
-    if structured print("@watch\t%\t%\t%\t%\t%\t%\n", item.id, name, address, type_name(item.field), value, item.freeze);
-    else print("  #%  %  %  % = %  [%]\n", item.id, name, address, type_name(item.field), value, item.freeze);
+    return value, address, false;
 }
 
 address_command :: (app: *Inspector, command: string, arguments: string) -> string {
@@ -313,7 +318,7 @@ address_command :: (app: *Inspector, command: string, arguments: string) -> stri
         if line != "" return "usage: peek <type> <address>";
         snapshot: Region_Snapshot;
         if !region_snapshot(*app.region, *snapshot) return "published region unavailable";
-        print("%  %  = %\n", show_address(base), type_name(field),
+        report("%  %  = %\n", show_address(base), type_name(field),
               format_value(field, snapshot.bytes.data + (base - REGION_BASE)));
         return "";
     }
@@ -326,7 +331,7 @@ add_watch :: (app: *Inspector, path: Watch_Path, field: Value_Type, label: strin
     if !is_utf8(name) return "watch description must be UTF-8";
     id, ok := watch_add(*app.watches, .{label = name, path = path, field = field});
     if !ok return "watch list is full";
-    print("Added watch #%.\n", id);
+    report("Added watch #%.\n", id);
     return "";
 }
 
@@ -347,14 +352,14 @@ watch_command :: (app: *Inspector, command: string, arguments: string) -> string
     case "unwatch";
         if line != "" return "usage: unwatch <id>";
         watch_remove(*app.watches, id);
-        print("Removed watch #%.\n", id);
+        report("Removed watch #%.\n", id);
     case "rename";
         label := unquote(line);
         if label == "" || !is_utf8(label) return "provide a nonempty UTF-8 description";
         new_label := copy_string(label);
         free(item.label);
         item.label = new_label;
-        print("Renamed watch #%.\n", id);
+        report("Renamed watch #%.\n", id);
     case "freeze";
         mode: Freeze_Mode;
         if line == {
@@ -366,7 +371,7 @@ watch_command :: (app: *Inspector, command: string, arguments: string) -> string
         case;        return "usage: freeze <id> [exact|min|max|off]";
         }
         if !watch_freeze(item, *app.region, mode) return "cannot freeze: watch unresolved, region offline, or mode invalid for the type";
-        print("Freeze #%: %.\n", id, mode);
+        report("Freeze #%: %.\n", id, mode);
     }
     return "";
 }
@@ -376,7 +381,7 @@ set_value :: (app: *Inspector, item: *Watch, line: string) -> string {
     value, valid := parse_value(item.field, line);
     if !valid return "value is invalid or does not fit";
     if !write_watch(item, *app.region, *value.value) return "write failed: published region unavailable or watch unresolved";
-    print("Wrote %.\n", format_value(item.field, value.value.bytes.data));
+    report("Wrote %.\n", format_value(item.field, value.value.bytes.data));
     return "";
 }
 
@@ -394,7 +399,7 @@ dump_region :: (app: *Inspector, arguments: string) -> string {
         width := cast(int) min(size - offset, 16);
         field := Value_Type.{kind = .BYTES, width = width};
         bytes := snapshot.bytes.data + (address - REGION_BASE + offset);
-        print("%  %\n", show_address(address + offset), format_value(field, bytes));
+        report("%  %\n", show_address(address + offset), format_value(field, bytes));
         offset += cast(u64) width;
     }
     return "";
@@ -419,8 +424,8 @@ pointer_command :: (app: *Inspector, arguments: string) -> string {
     snapshot: Region_Snapshot;
     if !region_snapshot(*app.region, *snapshot) return "published region unavailable";
     count := find_pointer_paths(*snapshot, target, cast(int) depth, cast(s64) max_offset);
-    print("Pointer paths: %\n", count);
-    if count == MAX_FOUND_PATHS print("Showing the first 50 paths.\n");
+    report("Pointer paths: %\n", count);
+    if count == MAX_FOUND_PATHS report("Showing the first 50 paths.\n");
     return "";
 }
 
@@ -439,8 +444,10 @@ load_watches :: (app: *Inspector, path: string, replace := false) -> string {
         app.watches = .{};
     }
     for table.watches watch_add(*app.watches, it);
-    print("Loaded % data watches; skipped % unsupported or out-of-region entries and % script blocks/entries; flattened % groups.\n",
-          table.watches.count, table.skipped, table.scripts, table.groups);
+    details := ifx table.skipped == 0 then "" else tprint(" Breakdown: % invalid record(s), % unsupported type(s), % unmapped address(es).",
+                 table.invalid_records, table.unsupported_types, table.unavailable_addresses);
+    report("Loaded % data watches; skipped % unsupported or out-of-region entries and % script blocks/entries; flattened % groups.%\n",
+          table.watches.count, table.skipped, table.scripts, table.groups, details);
     return "";
 }
 
@@ -459,7 +466,7 @@ save_watches :: (app: *Inspector, path: string) -> string {
     if !F.write_entire_file(scratch_path, xml) || !F.file_move(scratch_path, path) {
         return "could not save the table (destination must not already exist)";
     }
-    print("Saved % data watches.\n", app.watches.items.count);
+    report("Saved % data watches.\n", app.watches.items.count);
     return "";
 }
 
@@ -469,7 +476,7 @@ is_utf8 :: (text: string) -> bool {
 }
 
 command_help :: () {
-    print(#string HELP
+    report(#string HELP
 Session:  attach <token> | detach | status | quit
 Types:    u8 i8 u16 i16 u32 i32 u64 i64 f32 f64 bits:START:N bytes:N text:N wide:N
 Address:  hex logical address, region, or region+HEX; integers use decimal or 0xHEX
@@ -487,7 +494,7 @@ Watches:  watch <type> <address> [description] | watch-result <row> [description
 Tables:   open <table.CT> | load <table.CT> (append) | save <new-table.CT>
 HELP
     );
-    print("\n");
+    report("\n");
 }
 
 #scope_file
