@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CheatTable CheatEngineTableVersion="45">
+  <CheatEntries>
+    <CheatEntry><ID>1</ID><Description>"Available stock"</Description><VariableType>4 Bytes</VariableType><Address>10000000</Address></CheatEntry>
+    <CheatEntry><ID>2</ID><Description>"Finished parts"</Description><VariableType>4 Bytes</VariableType><Address>10000004</Address></CheatEntry>
+    <CheatEntry><ID>3</ID><Description>"Machine temperature"</Description><VariableType>Double</VariableType><Address>10000010</Address></CheatEntry>
+    <CheatEntry><ID>4</ID><Description>"Workshop name"</Description><VariableType>String</VariableType><Length>16</Length><ZeroTerminate>1</ZeroTerminate><Address>10000020</Address></CheatEntry>
+    <CheatEntry><ID>5</ID><Description>"Selected stock counter"</Description><VariableType>4 Bytes</VariableType><Address>10000040</Address><Offsets><Offset>0</Offset><Offset>0</Offset></Offsets></CheatEntry>
+  </CheatEntries>
+</CheatTable>
