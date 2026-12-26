@@ -1,0 +1,3 @@
+Loaded 7337 data watches; skipped 4268 unsupported or out-of-region entries; retained 794 script blocks/entries for inspection; retained 502 groups. Breakdown: 0 invalid record(s), 0 unsupported type(s), 4268 unmapped address(es).
+Loaded trusted Lua 5.3 runtime. Scripts have full host access.
+Lua syntax only: 820 section checks; 654 script entries passed, 0 failed, 140 entries contain no Lua. No table scripts executed. Runtime APIs, assembly and target addresses are not certified.

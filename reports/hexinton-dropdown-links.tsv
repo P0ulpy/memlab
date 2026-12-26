@@ -1,0 +1,1351 @@
+ordinal	id	description	linked_description	status	reason
+29	1337317015	Add All Great Runes 	ID	resolved-at-import	source entry 12829
+30	1337196085	Add All Key Items (1/1)	ID	resolved-at-import	source entry 12829
+31	1337317020	Add Tailoring Tools	ID	resolved-at-import	source entry 12829
+33	1337316997	Add All Reusables	ID	resolved-at-import	source entry 12829
+46	1337314648	Add All DLC Key Items (1/1)	ID	resolved-at-import	source entry 12829
+47	1337316996	Add All DLC Reusables	ID	resolved-at-import	source entry 12829
+48	1337317014	Add All DLC Special Items	ID	resolved-at-import	source entry 12829
+110	1337209947	Item ID (Icon)	Magic/GoodsDropdown(3)	resolved-at-import	source entry 12740
+111	1337209948	Item ID	Magic/GoodsDropdown(3)	resolved-at-import	source entry 12740
+112	1337209949	Type	ItemType	resolved-at-import	source entry 117
+127	1337193286	LastGrace	GraceDropdown	resolved-at-import	source entry 12731
+128	1337018650	TargetGrace	GraceDropdown	resolved-at-import	source entry 12731
+165	1337304915	Current animation	AnimDropdown	resolved-at-import	source entry 12732
+375	1337193430	Memory Slot 1	MagicID	resolved-at-import	source entry 12735
+376	1337193431	Memory Slot 2	MagicID	resolved-at-import	source entry 12735
+377	1337193441	Memory Slot 3	MagicID	resolved-at-import	source entry 12735
+378	1337193440	Memory Slot 4	MagicID	resolved-at-import	source entry 12735
+379	1337193439	Memory Slot 5	MagicID	resolved-at-import	source entry 12735
+380	1337193438	Memory Slot 6	MagicID	resolved-at-import	source entry 12735
+381	1337193437	Memory Slot 7	MagicID	resolved-at-import	source entry 12735
+382	1337193436	Memory Slot 8	MagicID	resolved-at-import	source entry 12735
+383	1337193435	Memory Slot 9	MagicID	resolved-at-import	source entry 12735
+384	1337193434	Memory Slot 10	MagicID	resolved-at-import	source entry 12735
+385	1337193433	Memory Slot 11	MagicID	resolved-at-import	source entry 12735
+386	1337193432	Memory Slot 12	MagicID	resolved-at-import	source entry 12735
+387	1337193443	Memory Slot 13	MagicID	resolved-at-import	source entry 12735
+388	1337193442	Memory Slot 14	MagicID	resolved-at-import	source entry 12735
+459	1337193506	Unused Gesture	Unused_Gesture	unresolved-at-import	dropdown source not found: Unused_Gesture
+460	1337193505	Unused Gesture	Unused_Gesture	unresolved-at-import	dropdown source not found: Unused_Gesture
+461	1337193512	Unused Gesture	Unused_Gesture	unresolved-at-import	dropdown source not found: Unused_Gesture
+462	1337193511	Unused Gesture	Unused_Gesture	unresolved-at-import	dropdown source not found: Unused_Gesture
+463	1337193510	Unused Gesture	Unused_Gesture	unresolved-at-import	dropdown source not found: Unused_Gesture
+464	1337193509	Unused Gesture	Unused_Gesture	unresolved-at-import	dropdown source not found: Unused_Gesture
+465	1337193515	Unused Gesture	Unused_Gesture	unresolved-at-import	dropdown source not found: Unused_Gesture
+733	1337212445	Current animation	AnimDropdown	resolved-at-import	source entry 12732
+734	240	Idle Animation	AnimDropdown	resolved-at-import	source entry 12732
+822	1337218104	Toggle Auto Lock-On	ON_OFF	unresolved-at-import	dropdown source not found: ON_OFF
+823	1337218127	Auto-Target	ON_OFF	unresolved-at-import	dropdown source not found: ON_OFF
+824	1337218126	Manual Attack Aiming	ON_OFF	unresolved-at-import	dropdown source not found: ON_OFF
+829	1337218116	Reset Camera Y-Axis	ON_OFF	unresolved-at-import	dropdown source not found: ON_OFF
+831	1337218128	Camera Auto Rotation	ON_OFF	unresolved-at-import	dropdown source not found: ON_OFF
+832	1337218105	Camera Auto Wall Recovery	ON_OFF	unresolved-at-import	dropdown source not found: ON_OFF
+837	1337218113	HUD	ON_OFF	unresolved-at-import	dropdown source not found: ON_OFF
+838	1337218137	Show Tutorials	ON_OFF	unresolved-at-import	dropdown source not found: ON_OFF
+839	1337218138	HDR	ON_OFF	unresolved-at-import	dropdown source not found: ON_OFF
+846	1337218139	Device for On-Screen Prompts	ON_OFF	unresolved-at-import	dropdown source not found: ON_OFF
+853	1337218142	Data Usage Agreement	ON_OFF	unresolved-at-import	dropdown source not found: ON_OFF
+868	1337259131	Auto-detect best rendering settings | 自動描画調整	ON_OFF	unresolved-at-import	dropdown source not found: ON_OFF
+869	1337259154	Ray Tracing Quality	GRAPHICS_OPTION	unresolved-at-import	dropdown source not found: GRAPHICS_OPTION
+870	1337259129	Quality Setting	GRAPHICS_OPTION	unresolved-at-import	dropdown source not found: GRAPHICS_OPTION
+872	1337259142	Texture quality	GRAPHICS_OPTION	unresolved-at-import	dropdown source not found: GRAPHICS_OPTION
+873	1337259143	Antialiasing Quality	GRAPHICS_OPTION	unresolved-at-import	dropdown source not found: GRAPHICS_OPTION
+874	1337259144	SSAO	GRAPHICS_OPTION	unresolved-at-import	dropdown source not found: GRAPHICS_OPTION
+875	1337259145	Depth of Field	GRAPHICS_OPTION	unresolved-at-import	dropdown source not found: GRAPHICS_OPTION
+876	1337259146	Motion Blur	GRAPHICS_OPTION	unresolved-at-import	dropdown source not found: GRAPHICS_OPTION
+877	1337259147	Shadow Quality	GRAPHICS_OPTION	unresolved-at-import	dropdown source not found: GRAPHICS_OPTION
+878	1337259148	Lightning Quality	GRAPHICS_OPTION	unresolved-at-import	dropdown source not found: GRAPHICS_OPTION
+879	1337259149	Effects Quality	GRAPHICS_OPTION	unresolved-at-import	dropdown source not found: GRAPHICS_OPTION
+880	1337259153	Volumetric Quality	GRAPHICS_OPTION	unresolved-at-import	dropdown source not found: GRAPHICS_OPTION
+881	1337259150	Reflection Quality	GRAPHICS_OPTION	unresolved-at-import	dropdown source not found: GRAPHICS_OPTION
+882	1337259151	Water Surface Quality	GRAPHICS_OPTION	unresolved-at-import	dropdown source not found: GRAPHICS_OPTION
+883	1337259152	Shader Quality	GRAPHICS_OPTION	unresolved-at-import	dropdown source not found: GRAPHICS_OPTION
+884	1337259155	Global Illumination Quality	GRAPHICS_OPTION	unresolved-at-import	dropdown source not found: GRAPHICS_OPTION
+885	1337259156	Grass Quality	GRAPHICS_OPTION	unresolved-at-import	dropdown source not found: GRAPHICS_OPTION
+932	1337309168	Dragon Eyes	Frenzied Body	resolved-at-import	source entry 934
+933	1337316981	Blood eyes	Frenzied Body	resolved-at-import	source entry 934
+1200	338234	Saving	BoolFlag	unresolved-at-import	dropdown source not found: BoolFlag
+1202	338236	Loading	BoolFlag	unresolved-at-import	dropdown source not found: BoolFlag
+1204	338238	Loading	BoolFlag	unresolved-at-import	dropdown source not found: BoolFlag
+1206	338240	Loading	BoolFlag	unresolved-at-import	dropdown source not found: BoolFlag
+2741	4030061	ID	NPCParamDropdown	resolved-at-import	source entry 12734
+3065	1337244251	NPC ID	NPCParamDropdown	resolved-at-import	source entry 12734
+3066	1337244252	NPC Think ID	NPCParamDropdown	resolved-at-import	source entry 12734
+9002	1337309057	Alabaster Lord (Evergaol)	Ulcerated Tree Spirit (Fringefolk Hero's Grave)	resolved-at-import	source entry 9024
+9003	1337212920	Beastman of Faram Azula (Groveside Cave)	Ulcerated Tree Spirit (Fringefolk Hero's Grave)	resolved-at-import	source entry 9024
+9004	1337214234	Bell Bearing Hunter (Warmaster's Shack)	Ulcerated Tree Spirit (Fringefolk Hero's Grave)	resolved-at-import	source entry 9024
+9005	1337270364	Black Knife Assassin (Deathtouched Catacombs)	Ulcerated Tree Spirit (Fringefolk Hero's Grave)	resolved-at-import	source entry 9024
+9006	1337270365	Bloodhound Knight Darriwil (Forlorn Hound Evergaol)	Ulcerated Tree Spirit (Fringefolk Hero's Grave)	resolved-at-import	source entry 9024
+9007	1337270366	Crucible Knight (Stormhill Evergaol)	Ulcerated Tree Spirit (Fringefolk Hero's Grave)	resolved-at-import	source entry 9024
+9008	1337270367	Deathbird (Limgrave)	Ulcerated Tree Spirit (Fringefolk Hero's Grave)	resolved-at-import	source entry 9024
+9009	1337270368	Demi-Human Chiefs (Coastal Cave)	Ulcerated Tree Spirit (Fringefolk Hero's Grave)	resolved-at-import	source entry 9024
+9010	1337212912	Erdtree Burial Watchdog (Stormfront Catacombs)	Ulcerated Tree Spirit (Fringefolk Hero's Grave)	resolved-at-import	source entry 9024
+9011	1337212935	Flying Dragon Agheel (Limgrave)	Ulcerated Tree Spirit (Fringefolk Hero's Grave)	resolved-at-import	source entry 9024
+9012	1337270377	Godrick the Grafted	Ulcerated Tree Spirit (Fringefolk Hero's Grave)	resolved-at-import	source entry 9024
+9013	1337270369	Grafted Scion (Chapel of Anticipation)	Ulcerated Tree Spirit (Fringefolk Hero's Grave)	resolved-at-import	source entry 9024
+9014	1337270370	Grave Warden Duelist (Murkwater Catacombs)	Ulcerated Tree Spirit (Fringefolk Hero's Grave)	resolved-at-import	source entry 9024
+9015	1337270371	Guardian Golem (Highroad Cave)	Ulcerated Tree Spirit (Fringefolk Hero's Grave)	resolved-at-import	source entry 9024
+9016	1337270372	Mad Pumpkin Head (Waypoint Ruins)	Ulcerated Tree Spirit (Fringefolk Hero's Grave)	resolved-at-import	source entry 9024
+9017	1337270376	Margit the Fell Omen	Ulcerated Tree Spirit (Fringefolk Hero's Grave)	resolved-at-import	source entry 9024
+9018	1337270373	Night's Cavalry (Limgrave)	Ulcerated Tree Spirit (Fringefolk Hero's Grave)	resolved-at-import	source entry 9024
+9019	1337212960	Patches (Murkwater Cave)	Ulcerated Tree Spirit (Fringefolk Hero's Grave)	resolved-at-import	source entry 9024
+9020	1337270378	Soldier of Godrick	Ulcerated Tree Spirit (Fringefolk Hero's Grave)	resolved-at-import	source entry 9024
+9021	1337212930	Stonedigger Troll (Limgrave Tunnels)	Ulcerated Tree Spirit (Fringefolk Hero's Grave)	resolved-at-import	source entry 9024
+9022	1337270374	Tibia Mariner (Summonwater Village)	Ulcerated Tree Spirit (Fringefolk Hero's Grave)	resolved-at-import	source entry 9024
+9023	1337270375	Tree Sentinel (Limgrave)	Ulcerated Tree Spirit (Fringefolk Hero's Grave)	resolved-at-import	source entry 9024
+9027	1337270392	Ancient Hero of Zamor (Weeping Evergaol)	Scaly Misbegotten (Morne Tunnels)	resolved-at-import	source entry 9036
+9028	1337270393	Cemetery Shade (Tombsward Catacombs)	Scaly Misbegotten (Morne Tunnels)	resolved-at-import	source entry 9036
+9029	1337270394	Deathbird (Weeping Peninsula)	Scaly Misbegotten (Morne Tunnels)	resolved-at-import	source entry 9036
+9030	1337270401	Erdtree Avatar	Scaly Misbegotten (Morne Tunnels)	resolved-at-import	source entry 9036
+9031	1337270395	Edtree Burial Watchdog (Impaler's Catacombs)	Scaly Misbegotten (Morne Tunnels)	resolved-at-import	source entry 9036
+9032	1337270396	Leonine Misbegotten (Morne Moangrave)	Scaly Misbegotten (Morne Tunnels)	resolved-at-import	source entry 9036
+9033	1337270397	Miranda the Blighted Bloom (Tombsward Cave)	Scaly Misbegotten (Morne Tunnels)	resolved-at-import	source entry 9036
+9034	1337270398	Night's Cavalry (Weeping Peninsula)	Scaly Misbegotten (Morne Tunnels)	resolved-at-import	source entry 9036
+9035	1337270399	Runebear (Earthbore Cave)	Scaly Misbegotten (Morne Tunnels)	resolved-at-import	source entry 9036
+9040	1337213498	Adan, Thief of Fire (Malefactor's Evergaol)	Tibia Mariner (East Liurnia)	resolved-at-import	source entry 9067
+9041	1337270402	Alecto, Black Knife Ringleader (Ringleader's Evergaol)	Tibia Mariner (East Liurnia)	resolved-at-import	source entry 9067
+9042	1337214238	Bell Bearing Hunter (Church of Vows)	Tibia Mariner (East Liurnia)	resolved-at-import	source entry 9067
+9043	1337270403	Black Knife Assassin (Black Knife Catacombs)	Tibia Mariner (East Liurnia)	resolved-at-import	source entry 9067
+9044	1337213445	Bloodhound Knight (Lakeside Crystal Cave)	Tibia Mariner (East Liurnia)	resolved-at-import	source entry 9067
+9045	1337213463	Bols, Carian Knight (Cuckoo's Evergaol)	Tibia Mariner (East Liurnia)	resolved-at-import	source entry 9067
+9046	1337270404	Cemetery Shade (Black Knife Catacombs)	Tibia Mariner (East Liurnia)	resolved-at-import	source entry 9067
+9047	1337213425	Cleanrot Knight (Stillwater Cave)	Tibia Mariner (East Liurnia)	resolved-at-import	source entry 9067
+9048	1337213487	Crystalian (Raya Lucaria Crystal Tunnel)	Tibia Mariner (East Liurnia)	resolved-at-import	source entry 9067
+9049	1337213477	Crystalian Spear & Crystalian Staff (Academy Crystal Cave)	Tibia Mariner (East Liurnia)	resolved-at-import	source entry 9067
+9050	1337270406	Death Rite Bird (Liurnia North)	Tibia Mariner (East Liurnia)	resolved-at-import	source entry 9067
+9051	1337270405	Deathbird (Liurnia South)	Tibia Mariner (East Liurnia)	resolved-at-import	source entry 9067
+9052	1337213461	Erdtree Avatar (Liurnia Northeast)	Tibia Mariner (East Liurnia)	resolved-at-import	source entry 9067
+9053	1337213489	Erdtree Avatar (Liurnia Southwest)	Tibia Mariner (East Liurnia)	resolved-at-import	source entry 9067
+9054	1337213435	Erdtree Burial Watchdog (Cliffbottom Catacombs)	Tibia Mariner (East Liurnia)	resolved-at-import	source entry 9067
+9055	1337270407	Glintstone Dragon Adula (Moonlight Altar)	Tibia Mariner (East Liurnia)	resolved-at-import	source entry 9067
+9056	1337213465	Glintstone Dragon Smarag (Liurnia)	Tibia Mariner (East Liurnia)	resolved-at-import	source entry 9067
+9057	1337213531	Magma Wyrm Makar (Ruin-Strewn Precipice)	Tibia Mariner (East Liurnia)	resolved-at-import	source entry 9067
+9058	1337270408	Night's Cavalry (Liurnia North)	Tibia Mariner (East Liurnia)	resolved-at-import	source entry 9067
+9059	1337270409	Night's Cavalry (Liurnia South)	Tibia Mariner (East Liurnia)	resolved-at-import	source entry 9067
+9060	1337213450	Omenkiller (Village of the Albinaurics)	Tibia Mariner (East Liurnia)	resolved-at-import	source entry 9067
+9061	1337270410	Onyx Lord (Royal Grave Evergaol)	Tibia Mariner (East Liurnia)	resolved-at-import	source entry 9067
+9062	1337213540	Red Wolf of Radagon (Raya Lucaria)	Tibia Mariner (East Liurnia)	resolved-at-import	source entry 9067
+9063	1337213559	Rennala, Queen of the Full Moon	Tibia Mariner (East Liurnia)	resolved-at-import	source entry 9067
+9064	1337270411	Royal Knight Loretta (Caria Manor)	Tibia Mariner (East Liurnia)	resolved-at-import	source entry 9067
+9065	1337213584	Royal Revenant (Kingsrealm Ruins)	Tibia Mariner (East Liurnia)	resolved-at-import	source entry 9067
+9066	1337213459	Spiritcaller Snail (Road's End Catacombs)	Tibia Mariner (East Liurnia)	resolved-at-import	source entry 9067
+9072	1337213249	Commander O'Neil (Swamp of Aeonia)	Cemetery Shade (Caelid Catacombs)	resolved-at-import	source entry 9071
+9073	1337213338	Crucible Knight & Misbegotten Warrior (Redmane Castle) 	Cemetery Shade (Caelid Catacombs)	resolved-at-import	source entry 9071
+9074	1337213352	Death Rite Bird (Caelid)	Cemetery Shade (Caelid Catacombs)	resolved-at-import	source entry 9071
+9075	1337213252	Decaying Ekzykes (Caelid)	Cemetery Shade (Caelid Catacombs)	resolved-at-import	source entry 9071
+9076	1337309053	Elder Dragon Greyoll (can apparently spawn invisible)	Cemetery Shade (Caelid Catacombs)	resolved-at-import	source entry 9071
+9077	1337270383	Erdtree Burial Watchdogs (Minor Erdtree Catacombs)	Cemetery Shade (Caelid Catacombs)	resolved-at-import	source entry 9071
+9078	1337270384	Fallingstar Beast (Sellia Crystal Tunnel)	Cemetery Shade (Caelid Catacombs)	resolved-at-import	source entry 9071
+9079	1337213215	Frenzied Duelist (Gaol Cave)	Cemetery Shade (Caelid Catacombs)	resolved-at-import	source entry 9071
+9080	1337213221	Mad Pumpkin Heads (Caelem Ruins)	Cemetery Shade (Caelid Catacombs)	resolved-at-import	source entry 9071
+9081	1337213204	Magma Wyrm (Gael Tunnel)	Cemetery Shade (Caelid Catacombs)	resolved-at-import	source entry 9071
+9082	1337213342	Night's Cavalry (Caelid)	Cemetery Shade (Caelid Catacombs)	resolved-at-import	source entry 9071
+9083	1337213238	Nox Swordstress and Nox Priest (Sellia, Town of Sorcery)	Cemetery Shade (Caelid Catacombs)	resolved-at-import	source entry 9071
+9084	1337270387	Putrid Avatar (Caelid)	Cemetery Shade (Caelid Catacombs)	resolved-at-import	source entry 9071
+9085	1337213327	Starscourge Radahn	Cemetery Shade (Caelid Catacombs)	resolved-at-import	source entry 9071
+9089	1337270380	Battlemage Hugues (Sellia Evergaol)	Putrid Tree Spirit (War-Dead Catacombs)	resolved-at-import	source entry 9099
+9090	1337270381	Beastmen of Faram Azula (Dragonbarrow Cave)	Putrid Tree Spirit (War-Dead Catacombs)	resolved-at-import	source entry 9099
+9091	1337214246	Bell Bearing Hunter (Isolated Merchant's Shack)	Putrid Tree Spirit (War-Dead Catacombs)	resolved-at-import	source entry 9099
+9092	1337270382	Black Blade Kindred (Bestial Sanctum)	Putrid Tree Spirit (War-Dead Catacombs)	resolved-at-import	source entry 9099
+9093	1337213231	Cleanrot Knights (Stillwater Cave)	Putrid Tree Spirit (War-Dead Catacombs)	resolved-at-import	source entry 9099
+9094	1337270385	Flying Dragon Greyll (Greyoll's Dragonbarrow)	Putrid Tree Spirit (War-Dead Catacombs)	resolved-at-import	source entry 9099
+9095	1337270386	Godskin Apostle (Divine Tower of Caelid)	Putrid Tree Spirit (War-Dead Catacombs)	resolved-at-import	source entry 9099
+9096	1337213347	Night's Cavalry (Dragonbarrow)	Putrid Tree Spirit (War-Dead Catacombs)	resolved-at-import	source entry 9099
+9097	1337270388	Putrid Avatar (Dragonbarrow)	Putrid Tree Spirit (War-Dead Catacombs)	resolved-at-import	source entry 9099
+9098	1337270390	Putrid Crystalians (Sellia Hideaway)	Putrid Tree Spirit (War-Dead Catacombs)	resolved-at-import	source entry 9099
+9103	1337270415	Ancient Dragon Lansseax (Altus Plateau)	Wormface (Altus Plateau)	resolved-at-import	source entry 9122
+9104	1337213732	Ancient Hero of Zamor (Sainted Hero's Grave)	Wormface (Altus Plateau)	resolved-at-import	source entry 9122
+9105	1337213624	Black Knife Assassin (Sage's Cave)	Wormface (Altus Plateau)	resolved-at-import	source entry 9122
+9106	1337214254	Black Knife Assassin (Sainted Hero's Grave)	Wormface (Altus Plateau)	resolved-at-import	source entry 9122
+9107	1337213741	Crystalian Spear and Crystalian Ringblade (Altus Tunnel)	Wormface (Altus Plateau)	resolved-at-import	source entry 9122
+9108	1337213600	Demi-Human Queen Gilika (Lux Ruins)	Wormface (Altus Plateau)	resolved-at-import	source entry 9122
+9109	1337213766	Elemer of the Briar (The Shaded Castle)	Wormface (Altus Plateau)	resolved-at-import	source entry 9122
+9110	1337213633	Erdtree Burial Watchdog (Wyndham Catacombs)	Wormface (Altus Plateau)	resolved-at-import	source entry 9122
+9111	1337213915	Fallingstar Beast (Altus Plateau)	Wormface (Altus Plateau)	resolved-at-import	source entry 9122
+9112	1337270417	Godefroy the Grafted (Golden Lineage Evergaol)	Wormface (Altus Plateau)	resolved-at-import	source entry 9122
+9113	1337213771	Godskin Apostle (Dominula, Windmill Village)	Wormface (Altus Plateau)	resolved-at-import	source entry 9122
+9114	1337213612	Necromancer Garris (Sage's Cave)	Wormface (Altus Plateau)	resolved-at-import	source entry 9122
+9115	1337213873	Night's Cavalry (Altus Plateau)	Wormface (Altus Plateau)	resolved-at-import	source entry 9122
+9116	1337213752	Omenkiller and Miranda the Blighted Bloom (Perfumer's Grotto)	Wormface (Altus Plateau)	resolved-at-import	source entry 9122
+9117	1337270418	Perfumer Tricia and Misbegotten Warrior (Unsightly Catacombs)	Wormface (Altus Plateau)	resolved-at-import	source entry 9122
+9118	1337270420	Sanguine Noble (Writheblood Ruins)	Wormface (Altus Plateau)	resolved-at-import	source entry 9122
+9119	1337213722	Stonedigger Troll (Old Altus Tunnel)	Wormface (Altus Plateau)	resolved-at-import	source entry 9122
+9120	1337270419	Tibia Mariner (Wyndham Ruins)	Wormface (Altus Plateau)	resolved-at-import	source entry 9122
+9121	1337213911	Tree Sentinels (Altus Plateau)	Wormface (Altus Plateau)	resolved-at-import	source entry 9122
+9126	1337214242	Bell Bearing Hunter (Hermit Merchant's Shack)	Onyx Lord (Sealed Tunnel)	resolved-at-import	source entry 9132
+9127	1337213803	Crucible Knight & Crucible Knight Ordovis (Auriza Hero Grave)	Onyx Lord (Sealed Tunnel)	resolved-at-import	source entry 9132
+9128	1337213875	Deathbird (Warmaster's Shack)	Onyx Lord (Sealed Tunnel)	resolved-at-import	source entry 9132
+9129	1337270416	Draconic Tree Sentinel (Capital Outskirts)	Onyx Lord (Sealed Tunnel)	resolved-at-import	source entry 9132
+9130	1337213844	Fell Twins (Divine Tower of East Altus)	Onyx Lord (Sealed Tunnel)	resolved-at-import	source entry 9132
+9131	1337213794	Grave Warden Duelist (Auriza Side Tomb)	Onyx Lord (Sealed Tunnel)	resolved-at-import	source entry 9132
+9136	1337213820	Godfrey, First Elden Lord (Golden Shade)	Morgott, the Omen King	resolved-at-import	source entry 9138
+9137	1337213869	Mohg, the Omen (Cathedral of the Forsaken)	Morgott, the Omen King	resolved-at-import	source entry 9138
+9139	1337213697	Mt. Gelmir	Esgar, Priest of Blood (Leyndell Catacombs)	resolved-at-import	source entry 9135
+9140	1337309182	Revive/Kill all in Area	Esgar, Priest of Blood (Leyndell Catacombs)	resolved-at-import	source entry 9135
+9142	1337213655	Abductor Virgins (Mt. Gelmir)	Esgar, Priest of Blood (Leyndell Catacombs)	resolved-at-import	source entry 9135
+9143	1337270413	Demi-Human Queen Maggie (Hermit Village)	Esgar, Priest of Blood (Leyndell Catacombs)	resolved-at-import	source entry 9135
+9144	1337213710	Demi-Human Queen Margot (Volano Cave)	Esgar, Priest of Blood (Leyndell Catacombs)	resolved-at-import	source entry 9135
+9145	1337213701	Full-Grown Fallingstar Beast (Ninth Mt. Gelmir Campsite)	Esgar, Priest of Blood (Leyndell Catacombs)	resolved-at-import	source entry 9135
+9146	1337213685	God-Devouring Serpent / Rykard, Lord of Blasphemy	Esgar, Priest of Blood (Leyndell Catacombs)	resolved-at-import	source entry 9135
+9147	1337213665	Godskin Noble (Temple of Eiglay)	Esgar, Priest of Blood (Leyndell Catacombs)	resolved-at-import	source entry 9135
+9148	1337213696	Kindred of Rot (Seethewater Cave)	Esgar, Priest of Blood (Leyndell Catacombs)	resolved-at-import	source entry 9135
+9149	1337213919	Magma Wyrm (Mt. Gelmir)	Esgar, Priest of Blood (Leyndell Catacombs)	resolved-at-import	source entry 9135
+9150	1337213643	Red Wolf of the Champion (Gelmir Hero's Grave)	Esgar, Priest of Blood (Leyndell Catacombs)	resolved-at-import	source entry 9135
+9151	1337213713	Ulcerated Tree Spirit (Mt. Gelmir)	Esgar, Priest of Blood (Leyndell Catacombs)	resolved-at-import	source entry 9135
+9152	1337213907	Mountaintops of the Giants	Esgar, Priest of Blood (Leyndell Catacombs)	resolved-at-import	source entry 9135
+9153	1337309181	Revive/Kill all in Area	Esgar, Priest of Blood (Leyndell Catacombs)	resolved-at-import	source entry 9135
+9154	1337213962	Ancient Hero of Zamor (Giant-Conquring Hero's Grave)	Esgar, Priest of Blood (Leyndell Catacombs)	resolved-at-import	source entry 9135
+9155	1337213924	Borealis the Freezing Fog (Freezing Lake)	Esgar, Priest of Blood (Leyndell Catacombs)	resolved-at-import	source entry 9135
+9156	1337213935	Commander Niall (Castle Sol)	Esgar, Priest of Blood (Leyndell Catacombs)	resolved-at-import	source entry 9135
+9157	1337270423	Death Rite Bird (Mountaintops of the Giants)	Esgar, Priest of Blood (Leyndell Catacombs)	resolved-at-import	source entry 9135
+9158	1337270424	Erdtree Avatar (Mountaintops of the Giants)	Esgar, Priest of Blood (Leyndell Catacombs)	resolved-at-import	source entry 9135
+9159	1337214034	Fire Giant	Esgar, Priest of Blood (Leyndell Catacombs)	resolved-at-import	source entry 9135
+9160	1337213943	Godskin Apostle and Godskin Noble  (Spiritcaller Cave) Spiritcaller Snail	Esgar, Priest of Blood (Leyndell Catacombs)	resolved-at-import	source entry 9135
+9161	1337270429	Ulcerated Tree Spirit (Giants' Mountaintop Catacombs)	Esgar, Priest of Blood (Leyndell Catacombs)	resolved-at-import	source entry 9135
+9162	1337270430	Vyke, Knight of the Roundtable (Lord Contender's Evergaol)	Esgar, Priest of Blood (Leyndell Catacombs)	resolved-at-import	source entry 9135
+9163	1337214071	Crumbling Farum Azula	Esgar, Priest of Blood (Leyndell Catacombs)	resolved-at-import	source entry 9135
+9164	1337309166	Revive/Kill all in Area	Esgar, Priest of Blood (Leyndell Catacombs)	resolved-at-import	source entry 9135
+9166	1337214072	Dragonlord Placidusax	Esgar, Priest of Blood (Leyndell Catacombs)	resolved-at-import	source entry 9135
+9167	1337214098	Godskin Duo	Esgar, Priest of Blood (Leyndell Catacombs)	resolved-at-import	source entry 9135
+9168	1337214078	Malekith, the Black Blade	Esgar, Priest of Blood (Leyndell Catacombs)	resolved-at-import	source entry 9135
+9169	1337309031	Forbidden Lands	Esgar, Priest of Blood (Leyndell Catacombs)	resolved-at-import	source entry 9135
+9170	1337309165	Revive/Kill all in Area	Esgar, Priest of Blood (Leyndell Catacombs)	resolved-at-import	source entry 9135
+9171	1337214250	Black Blade Kindred (Forbidden Lands)	Esgar, Priest of Blood (Leyndell Catacombs)	resolved-at-import	source entry 9135
+9172	1337270427	Night's Cavalry (Forbidden Lands)	Esgar, Priest of Blood (Leyndell Catacombs)	resolved-at-import	source entry 9135
+9173	1337214112	Stray Mimic Tear (Hidden Path to the Haligtree)	Esgar, Priest of Blood (Leyndell Catacombs)	resolved-at-import	source entry 9135
+9174	1337309032	Consecrated Snowfields	Esgar, Priest of Blood (Leyndell Catacombs)	resolved-at-import	source entry 9135
+9175	1337309164	Revive/Kill all in Area	Esgar, Priest of Blood (Leyndell Catacombs)	resolved-at-import	source entry 9135
+9176	1337270421	Astel, Stars of Darkness (Yelough Anix Tunnel)	Esgar, Priest of Blood (Leyndell Catacombs)	resolved-at-import	source entry 9135
+9177	1337270422	Death Rite Bird (Consecrated Snowfield)	Esgar, Priest of Blood (Leyndell Catacombs)	resolved-at-import	source entry 9135
+9178	1337270425	Great Wyrm Theodorix (Consecrated Snowfield)	Esgar, Priest of Blood (Leyndell Catacombs)	resolved-at-import	source entry 9135
+9179	1337270426	Misbegotten Crusader (Cave of the Forlorn)	Esgar, Priest of Blood (Leyndell Catacombs)	resolved-at-import	source entry 9135
+9180	1337214013	Night's Cavalry Duo (Consecrated Snowfield)	Esgar, Priest of Blood (Leyndell Catacombs)	resolved-at-import	source entry 9135
+9181	1337309132	Putrid Avatar	Esgar, Priest of Blood (Leyndell Catacombs)	resolved-at-import	source entry 9135
+9182	1337270428	Putrid Grave Warden Duelist (Consecrated Snowfield Catacombs)	Esgar, Priest of Blood (Leyndell Catacombs)	resolved-at-import	source entry 9135
+9183	1337214035	Miquella's Haligtree	Esgar, Priest of Blood (Leyndell Catacombs)	resolved-at-import	source entry 9135
+9184	1337309163	Revive/Kill all in Area	Esgar, Priest of Blood (Leyndell Catacombs)	resolved-at-import	source entry 9135
+9185	1337214036	Loretta, Knight of the Haligtree	Esgar, Priest of Blood (Leyndell Catacombs)	resolved-at-import	source entry 9135
+9186	1337270431	Malenia, Goddess of Rot	Esgar, Priest of Blood (Leyndell Catacombs)	resolved-at-import	source entry 9135
+9193	1337214113	Siofra River	Esgar, Priest of Blood (Leyndell Catacombs)	resolved-at-import	source entry 9135
+9194	1337309162	Revive/Kill all in Area	Esgar, Priest of Blood (Leyndell Catacombs)	resolved-at-import	source entry 9135
+9195	1337270437	Ancestor Spirit (Siofra River Bank)	Esgar, Priest of Blood (Leyndell Catacombs)	resolved-at-import	source entry 9135
+9196	1337214117	Dragonkin Soldier (Siofra River Bank)	Esgar, Priest of Blood (Leyndell Catacombs)	resolved-at-import	source entry 9135
+9197	1337270438	Mohg, Lord of Blood	Esgar, Priest of Blood (Leyndell Catacombs)	resolved-at-import	source entry 9135
+9198	1337270439	Ainsel River	Esgar, Priest of Blood (Leyndell Catacombs)	resolved-at-import	source entry 9135
+9199	1337309161	Revive/Kill all in Area	Esgar, Priest of Blood (Leyndell Catacombs)	resolved-at-import	source entry 9135
+9200	1337270440	Dragonkin Soldier of Nokstella (Ainsel River)	Esgar, Priest of Blood (Leyndell Catacombs)	resolved-at-import	source entry 9135
+9201	1337309033	Nokron Eternal City	Esgar, Priest of Blood (Leyndell Catacombs)	resolved-at-import	source entry 9135
+9202	1337309160	Revive/Kill all in Area	Esgar, Priest of Blood (Leyndell Catacombs)	resolved-at-import	source entry 9135
+9203	1337214147	Mimic Tear (Nokron, Eternal City)	Esgar, Priest of Blood (Leyndell Catacombs)	resolved-at-import	source entry 9135
+9204	1337214136	Regal Ancestor Spirit (Ancestral Woods)	Esgar, Priest of Blood (Leyndell Catacombs)	resolved-at-import	source entry 9135
+9205	1337214162	Valiant Gargoyles (Siofra Aqueduct)	Esgar, Priest of Blood (Leyndell Catacombs)	resolved-at-import	source entry 9135
+9206	1337214255	Deeproot Depths	Esgar, Priest of Blood (Leyndell Catacombs)	resolved-at-import	source entry 9135
+9207	1337309159	Revive/Kill all in Area	Esgar, Priest of Blood (Leyndell Catacombs)	resolved-at-import	source entry 9135
+9208	1337270443	Crucible Knight Siluria	Esgar, Priest of Blood (Leyndell Catacombs)	resolved-at-import	source entry 9135
+9209	1337270444	Fia's Champions	Esgar, Priest of Blood (Leyndell Catacombs)	resolved-at-import	source entry 9135
+9210	1337270445	Lichdragon Fortissax	Esgar, Priest of Blood (Leyndell Catacombs)	resolved-at-import	source entry 9135
+9211	1337309034	Lake of Rot	Esgar, Priest of Blood (Leyndell Catacombs)	resolved-at-import	source entry 9135
+9212	1337309158	Revive/Kill all in Area	Esgar, Priest of Blood (Leyndell Catacombs)	resolved-at-import	source entry 9135
+9213	1337270442	Astel, Naturalborn of the Void	Esgar, Priest of Blood (Leyndell Catacombs)	resolved-at-import	source entry 9135
+9214	1337270441	Dragonkin Soldier (Lake of Rot)	Esgar, Priest of Blood (Leyndell Catacombs)	resolved-at-import	source entry 9135
+9215	1337309035	Leyendell, Ashen Capital	Esgar, Priest of Blood (Leyndell Catacombs)	resolved-at-import	source entry 9135
+9216	1337309157	Revive/Kill all in Area	Esgar, Priest of Blood (Leyndell Catacombs)	resolved-at-import	source entry 9135
+9217	1337213897	Godfrey, First Elden Lord (Hoarah Loux)	Esgar, Priest of Blood (Leyndell Catacombs)	resolved-at-import	source entry 9135
+9218	1337213886	Sir Gideon Ofnir, the All-Knowing	Esgar, Priest of Blood (Leyndell Catacombs)	resolved-at-import	source entry 9135
+9219	1337309036	Elden Throne	Esgar, Priest of Blood (Leyndell Catacombs)	resolved-at-import	source entry 9135
+9220	1337309156	Revive/Kill all in Area	Esgar, Priest of Blood (Leyndell Catacombs)	resolved-at-import	source entry 9135
+9221	1337213906	Radagon of the Golden Order / Elden Beast	Esgar, Priest of Blood (Leyndell Catacombs)	resolved-at-import	source entry 9135
+9224	1337314968	Knight of the Solitary Gaol	Renalla Twin Moon Knight Boss	resolved-at-import	source entry 9284
+9225	1337314969		Knight of the Solitary Gaol	resolved-at-import	source entry 9284
+9226	1337314970		Knight of the Solitary Gaol	resolved-at-import	source entry 9284
+9227	1337314971		Knight of the Solitary Gaol	resolved-at-import	source entry 9284
+9228	1337314972		Knight of the Solitary Gaol	resolved-at-import	source entry 9284
+9229	1337314905	Chief Bloodfiend	Renalla Twin Moon Knight Boss	resolved-at-import	source entry 9284
+9230	1337314906		Knight of the Solitary Gaol	resolved-at-import	source entry 9284
+9231	1337314908		Knight of the Solitary Gaol	resolved-at-import	source entry 9284
+9232	1337314907		Knight of the Solitary Gaol	resolved-at-import	source entry 9284
+9233	1337314909		Knight of the Solitary Gaol	resolved-at-import	source entry 9284
+9234	1337314910		Knight of the Solitary Gaol	resolved-at-import	source entry 9284
+9235	1337314913		Knight of the Solitary Gaol	resolved-at-import	source entry 9284
+9236	1337314914		Knight of the Solitary Gaol	resolved-at-import	source entry 9284
+9237	1337314912		Knight of the Solitary Gaol	resolved-at-import	source entry 9284
+9238	1337314911		Knight of the Solitary Gaol	resolved-at-import	source entry 9284
+9239	1337314916	Demi Human Swordsman Onze	Renalla Twin Moon Knight Boss	resolved-at-import	source entry 9284
+9240	1337314917		Knight of the Solitary Gaol	resolved-at-import	source entry 9284
+9241	1337314918		Knight of the Solitary Gaol	resolved-at-import	source entry 9284
+9242	1337314920		Knight of the Solitary Gaol	resolved-at-import	source entry 9284
+9243	1337314919		Knight of the Solitary Gaol	resolved-at-import	source entry 9284
+9244	1337314921		Knight of the Solitary Gaol	resolved-at-import	source entry 9284
+9245	1337314922		Knight of the Solitary Gaol	resolved-at-import	source entry 9284
+9246	1337314923		Knight of the Solitary Gaol	resolved-at-import	source entry 9284
+9247	1337314924		Knight of the Solitary Gaol	resolved-at-import	source entry 9284
+9248	1337314926	Divine Beast Dancing Lion	Renalla Twin Moon Knight Boss	resolved-at-import	source entry 9284
+9249	1337314927		Knight of the Solitary Gaol	resolved-at-import	source entry 9284
+9250	1337314928		Knight of the Solitary Gaol	resolved-at-import	source entry 9284
+9251	1337314929		Knight of the Solitary Gaol	resolved-at-import	source entry 9284
+9252	1337314930		Knight of the Solitary Gaol	resolved-at-import	source entry 9284
+9253	1337314931		Knight of the Solitary Gaol	resolved-at-import	source entry 9284
+9254	1337314932		Knight of the Solitary Gaol	resolved-at-import	source entry 9284
+9255	1337314933		Knight of the Solitary Gaol	resolved-at-import	source entry 9284
+9256	1337314934		Knight of the Solitary Gaol	resolved-at-import	source entry 9284
+9257	1337314935		Knight of the Solitary Gaol	resolved-at-import	source entry 9284
+9258	1337314936		Knight of the Solitary Gaol	resolved-at-import	source entry 9284
+9259	1337314937		Knight of the Solitary Gaol	resolved-at-import	source entry 9284
+9260	1337314938		Knight of the Solitary Gaol	resolved-at-import	source entry 9284
+9261	1337314939		Knight of the Solitary Gaol	resolved-at-import	source entry 9284
+9262	1337314940		Knight of the Solitary Gaol	resolved-at-import	source entry 9284
+9263	1337314942		Knight of the Solitary Gaol	resolved-at-import	source entry 9284
+9264	1337314943		Knight of the Solitary Gaol	resolved-at-import	source entry 9284
+9265	1337314944		Knight of the Solitary Gaol	resolved-at-import	source entry 9284
+9266	1337314945		Knight of the Solitary Gaol	resolved-at-import	source entry 9284
+9267	1337314948	Ghostflame Dragon	Renalla Twin Moon Knight Boss	resolved-at-import	source entry 9284
+9268	1337314947		Knight of the Solitary Gaol	resolved-at-import	source entry 9284
+9269	1337314949		Knight of the Solitary Gaol	resolved-at-import	source entry 9284
+9270	1337314950		Knight of the Solitary Gaol	resolved-at-import	source entry 9284
+9271	1337314951		Knight of the Solitary Gaol	resolved-at-import	source entry 9284
+9272	1337314953		Knight of the Solitary Gaol	resolved-at-import	source entry 9284
+9273	1337314954		Knight of the Solitary Gaol	resolved-at-import	source entry 9284
+9274	1337314955		Knight of the Solitary Gaol	resolved-at-import	source entry 9284
+9275	1337314956		Knight of the Solitary Gaol	resolved-at-import	source entry 9284
+9276	1337314958	Lamenter	Renalla Twin Moon Knight Boss	resolved-at-import	source entry 9284
+9277	1337314959		Knight of the Solitary Gaol	resolved-at-import	source entry 9284
+9278	1337314960		Knight of the Solitary Gaol	resolved-at-import	source entry 9284
+9279	1337314961		Knight of the Solitary Gaol	resolved-at-import	source entry 9284
+9280	1337314962		Knight of the Solitary Gaol	resolved-at-import	source entry 9284
+9281	1337314963		Knight of the Solitary Gaol	resolved-at-import	source entry 9284
+9282	1337314964		Knight of the Solitary Gaol	resolved-at-import	source entry 9284
+9283	1337314965		Knight of the Solitary Gaol	resolved-at-import	source entry 9284
+9285	1337314558		Knight of the Solitary Gaol	resolved-at-import	source entry 9284
+9286	1337314559		Knight of the Solitary Gaol	resolved-at-import	source entry 9284
+9287	1337314560		Knight of the Solitary Gaol	resolved-at-import	source entry 9284
+9288	1337314561		Knight of the Solitary Gaol	resolved-at-import	source entry 9284
+9289	1337314562		Knight of the Solitary Gaol	resolved-at-import	source entry 9284
+9290	1337314563		Knight of the Solitary Gaol	resolved-at-import	source entry 9284
+9291	1337314564		Knight of the Solitary Gaol	resolved-at-import	source entry 9284
+9292	1337314565		Knight of the Solitary Gaol	resolved-at-import	source entry 9284
+9293	1337314566		Knight of the Solitary Gaol	resolved-at-import	source entry 9284
+9294	1337314567		Knight of the Solitary Gaol	resolved-at-import	source entry 9284
+9301	1337314979	Dancer of Ranah	Putrescent Knight	resolved-at-import	source entry 9311
+9306	1337314985	Ghostflame Dragon Ruins	Putrescent Knight	resolved-at-import	source entry 9311
+9320	1337315002	Jori, Elder Inquisitor	Midra Lord of Frenzied Flame	resolved-at-import	source entry 9344
+9628	1337309335	Preceptor Seluvis 	Miriel, Pastor of Vows 	resolved-at-import	source entry 9627
+9630	1337309147	Sorceress Sellen	Merchant Kalé 	resolved-at-import	source entry 9629
+9632	1337214002	Alexander Iron Fist 	Merchant Kalé 	resolved-at-import	source entry 9629
+9633	1337309137	Devious Commoner 	Merchant Kalé 	resolved-at-import	source entry 9629
+9635	1337309138	Fia	Miriel, Pastor of Vows 	resolved-at-import	source entry 9627
+9636	1337214011	Irina	Merchant Kalé 	resolved-at-import	source entry 9629
+9637	1337214012	Edgar 	Miriel, Pastor of Vows 	resolved-at-import	source entry 9627
+9638	1337308970	Latenna	Merchant Kalé 	resolved-at-import	source entry 9629
+9639	1337309143	Yura	Merchant Kalé 	resolved-at-import	source entry 9629
+9640	1337214017	Tophs	Miriel, Pastor of Vows 	resolved-at-import	source entry 9627
+9641	1337214018	Jar Bairn	Merchant Kalé 	resolved-at-import	source entry 9629
+9643	1337214020	Blackguard	Merchant Kalé 	resolved-at-import	source entry 9629
+9644	1337214021	Millicent 	Merchant Kalé 	resolved-at-import	source entry 9629
+9645	1337214022	Nepheli Loux 	Merchant Kalé 	resolved-at-import	source entry 9629
+9658	1337212408	Iron Whetblade (Heavy)	Black Whetblade (Occult)	resolved-at-import	source entry 9673
+9659	1337212409	Iron Whetblade (Keen)	Black Whetblade (Occult)	resolved-at-import	source entry 9673
+9660	1337212410	Iron Whetblade (Quality)	Black Whetblade (Occult)	resolved-at-import	source entry 9673
+9661	1337212411		Black Whetblade (Occult)	resolved-at-import	source entry 9673
+9662	1337212412	Red-Hot Whetblade (Fire)	Black Whetblade (Occult)	resolved-at-import	source entry 9673
+9663	1337212413	Red-Hot Whetblade (Flame Art)	Black Whetblade (Occult)	resolved-at-import	source entry 9673
+9664	1337212414		Black Whetblade (Occult)	resolved-at-import	source entry 9673
+9665	1337212415	Sanctified Whetblade (Lightning)	Black Whetblade (Occult)	resolved-at-import	source entry 9673
+9666	1337212416	Sanctified Whetblade (Sacred)	Black Whetblade (Occult)	resolved-at-import	source entry 9673
+9667	1337212417		Black Whetblade (Occult)	resolved-at-import	source entry 9673
+9668	1337212419	Glintstone Whetblade (Magic)	Black Whetblade (Occult)	resolved-at-import	source entry 9673
+9669	1337212420	Glintstone Whetblade (Frost)	Black Whetblade (Occult)	resolved-at-import	source entry 9673
+9670	1337212421		Black Whetblade (Occult)	resolved-at-import	source entry 9673
+9671	1337212422	Black Whetblade (Poison)	Black Whetblade (Occult)	resolved-at-import	source entry 9673
+9672	1337212423	Black Whetblade (Blood)	Black Whetblade (Occult)	resolved-at-import	source entry 9673
+9680	1337317123	Ash of War: Carian Retaliation	Ash of War: No Skill	resolved-at-import	source entry 9679
+9681	1337317124	Ash of War:  Thop's Barrier	Ash of War: No Skill	resolved-at-import	source entry 9679
+9682	1337317125	Ash of War: Barricade Shield	Ash of War: No Skill	resolved-at-import	source entry 9679
+9683	1337317126	Ash of War: Shield Crash	Ash of War: No Skill	resolved-at-import	source entry 9679
+9684	1337317127	Ash of War: Shield Bash	Ash of War: No Skill	resolved-at-import	source entry 9679
+9685	1337317128	Ash of War: Storm Wall	Ash of War: No Skill	resolved-at-import	source entry 9679
+9686	1337317129	Ash of War: Golden Parry	Ash of War: No Skill	resolved-at-import	source entry 9679
+9687	1337317130	Ash of War: Parry	Ash of War: No Skill	resolved-at-import	source entry 9679
+9688	1337317131	Ash of War: Rain of Arrows	Ash of War: No Skill	resolved-at-import	source entry 9679
+9689	1337317132	Ash of War: Enchanted Shot	Ash of War: No Skill	resolved-at-import	source entry 9679
+9690	1337317133	Ash of War: Sky Shot	Ash of War: No Skill	resolved-at-import	source entry 9679
+9691	1337317134	Ash of War: Barrage	Ash of War: No Skill	resolved-at-import	source entry 9679
+9692	1337317135	Ash of War: Through and Through	Ash of War: No Skill	resolved-at-import	source entry 9679
+9693	1337317136	Ash of War: Mighty Shot	Ash of War: No Skill	resolved-at-import	source entry 9679
+9694	1337317137	Ash of War: Assassin's Gambit	Ash of War: No Skill	resolved-at-import	source entry 9679
+9695	1337317138	Ash of War: White Shadow's Lure	Ash of War: No Skill	resolved-at-import	source entry 9679
+9696	1337317139	Ash of War: Lifesteal Fist	Ash of War: No Skill	resolved-at-import	source entry 9679
+9697	1337317140	Ash of War: Spectral Lance	Ash of War: No Skill	resolved-at-import	source entry 9679
+9698	1337317141	Ash of War: Hoarfrost Stomp	Ash of War: No Skill	resolved-at-import	source entry 9679
+9699	1337317142	Ash of War: Chilling Mist	Ash of War: No Skill	resolved-at-import	source entry 9679
+9700	1337317143	Ash of War: Ice Spear	Ash of War: No Skill	resolved-at-import	source entry 9679
+9701	1337317144	Ash of War: Seppuku	Ash of War: No Skill	resolved-at-import	source entry 9679
+9702	1337317145	Ash of War: Blood Tax	Ash of War: No Skill	resolved-at-import	source entry 9679
+9703	1337317146	Ash of War: Bloody Slash	Ash of War: No Skill	resolved-at-import	source entry 9679
+9704	1337317147	Ash of War: Blood Blade	Ash of War: No Skill	resolved-at-import	source entry 9679
+9705	1337317148	Ash of War: Poison Moth Flight	Ash of War: No Skill	resolved-at-import	source entry 9679
+9706	1337317149	Ash of War: Poisonous Mist	Ash of War: No Skill	resolved-at-import	source entry 9679
+9707	1337317150	Ash of War: Holy Ground	Ash of War: No Skill	resolved-at-import	source entry 9679
+9708	1337317151	Ash of War: Vow of the Indomitable	Ash of War: No Skill	resolved-at-import	source entry 9679
+9709	1337317152	Ash of War: Golden Vow	Ash of War: No Skill	resolved-at-import	source entry 9679
+9710	1337317153	Ash of War: Golden Slam	Ash of War: No Skill	resolved-at-import	source entry 9679
+9711	1337317154	Ash of War: Golden Land	Ash of War: No Skill	resolved-at-import	source entry 9679
+9712	1337317155	Ash of War: Shared Order	Ash of War: No Skill	resolved-at-import	source entry 9679
+9713	1337317156	Ash of War: Sacred Order	Ash of War: No Skill	resolved-at-import	source entry 9679
+9714	1337317157	Ash of War: Sacred Ring of Light	Ash of War: No Skill	resolved-at-import	source entry 9679
+9715	1337317158	Ash of War: Prayerful Strike	Ash of War: No Skill	resolved-at-import	source entry 9679
+9716	1337317159	Ash of War: Sacred Blade	Ash of War: No Skill	resolved-at-import	source entry 9679
+9717	1337317160	Ash of War: Lightning Ram	Ash of War: No Skill	resolved-at-import	source entry 9679
+9718	1337317161	Ash of War: Lightning Slash	Ash of War: No Skill	resolved-at-import	source entry 9679
+9719	1337317162	Ash of War: Thunderbolt	Ash of War: No Skill	resolved-at-import	source entry 9679
+9720	1337317163	Ash of War: Black Flame Tornado	Ash of War: No Skill	resolved-at-import	source entry 9679
+9721	1337317164	Ash of War: Prelate's Charge	Ash of War: No Skill	resolved-at-import	source entry 9679
+9722	1337317165	Ash of War: Eruption	Ash of War: No Skill	resolved-at-import	source entry 9679
+9723	1337317166	Ash of War: Flame of the Redmanes	Ash of War: No Skill	resolved-at-import	source entry 9679
+9724	1337317167	Ash of War: Flaming Strike	Ash of War: No Skill	resolved-at-import	source entry 9679
+9725	1337317168	Ash of War: Waves of Darkness	Ash of War: No Skill	resolved-at-import	source entry 9679
+9726	1337317169	Ash of War: Gravitas	Ash of War: No Skill	resolved-at-import	source entry 9679
+9727	1337317170	Ash of War: Loretta's slash	Ash of War: No Skill	resolved-at-import	source entry 9679
+9728	1337317171	Ash of War: Spinning Weapon	Ash of War: No Skill	resolved-at-import	source entry 9679
+9729	1337317172	Ash of War: Carian Grandeur	Ash of War: No Skill	resolved-at-import	source entry 9679
+9730	1337317173	Ash of War: Carian Greatsword	Ash of War: No Skill	resolved-at-import	source entry 9679
+9731	1337317174	Ash of War: Glintblade Phalanx	Ash of War: No Skill	resolved-at-import	source entry 9679
+9732	1337317175	Ash of War: Glintstone Pebble	Ash of War: No Skill	resolved-at-import	source entry 9679
+9733	1337317176	Ash of War: Royal Knight's Resolve	Ash of War: No Skill	resolved-at-import	source entry 9679
+9734	1337317177	Ash of War: Determination	Ash of War: No Skill	resolved-at-import	source entry 9679
+9735	1337317178	Ash of War: Phantom Slash	Ash of War: No Skill	resolved-at-import	source entry 9679
+9736	1337317179	Ash of War: Vacuum Slice	Ash of War: No Skill	resolved-at-import	source entry 9679
+9737	1337317180	Ash of War: Storm Stomp	Ash of War: No Skill	resolved-at-import	source entry 9679
+9738	1337317181	Ash of War: Stormcaller	Ash of War: No Skill	resolved-at-import	source entry 9679
+9739	1337317182	Ash of War: Storm Assault	Ash of War: No Skill	resolved-at-import	source entry 9679
+9740	1337317183	Ash of War: Storm Blade	Ash of War: No Skill	resolved-at-import	source entry 9679
+9741	1337317184	Ash of War: Giant Hunt	Ash of War: No Skill	resolved-at-import	source entry 9679
+9742	1337317185	Ash of War: Spinning Strikes	Ash of War: No Skill	resolved-at-import	source entry 9679
+9743	1337317186	Ash of War: Charge Forth	Ash of War: No Skill	resolved-at-import	source entry 9679
+9744	1337317187	Ash of War: Square Off	Ash of War: No Skill	resolved-at-import	source entry 9679
+9745	1337317188	Ash of War: Beast's Roar	Ash of War: No Skill	resolved-at-import	source entry 9679
+9746	1337317189	Ash of War: Raptor of the Mists	Ash of War: No Skill	resolved-at-import	source entry 9679
+9747	1337317190	Ash of War: Bloodhound's Step	Ash of War: No Skill	resolved-at-import	source entry 9679
+9748	1337317191	Ash of War: Quickstep	Ash of War: No Skill	resolved-at-import	source entry 9679
+9749	1337317192	Ash of War: Unsheathe	Ash of War: No Skill	resolved-at-import	source entry 9679
+9750	1337317193	Ash of War: Sword Dance	Ash of War: No Skill	resolved-at-import	source entry 9679
+9751	1337317194	Ash of War: Double Slash	Ash of War: No Skill	resolved-at-import	source entry 9679
+9752	1337317195	Ash of War: Repeating Thrust	Ash of War: No Skill	resolved-at-import	source entry 9679
+9753	1337317196	Ash of War: Piercing Fang	Ash of War: No Skill	resolved-at-import	source entry 9679
+9754	1337317197	Ash of War: Impaling Thrust	Ash of War: No Skill	resolved-at-import	source entry 9679
+9755	1337317198	Ash of War: Spinning Slash	Ash of War: No Skill	resolved-at-import	source entry 9679
+9756	1337317199	Ash of War: Troll's Roar	Ash of War: No Skill	resolved-at-import	source entry 9679
+9757	1337317200	Ash of War: Braggart's Roar	Ash of War: No Skill	resolved-at-import	source entry 9679
+9758	1337317201	Ash of War: Barbaric Roar	Ash of War: No Skill	resolved-at-import	source entry 9679
+9759	1337317202	Ash of War: War Cry	Ash of War: No Skill	resolved-at-import	source entry 9679
+9760	1337317203	Ash of War: Hoarah Loux's Earthshaker	Ash of War: No Skill	resolved-at-import	source entry 9679
+9761	1337317204	Ash of War: Earthshaker	Ash of War: No Skill	resolved-at-import	source entry 9679
+9762	1337317205	Ash of War: Ground Slam	Ash of War: No Skill	resolved-at-import	source entry 9679
+9763	1337317206	Ash of War: Endure	Ash of War: No Skill	resolved-at-import	source entry 9679
+9764	1337317207	Ash of War: Kick	Ash of War: No Skill	resolved-at-import	source entry 9679
+9765	1337317208	Ash of War: Cragblade	Ash of War: No Skill	resolved-at-import	source entry 9679
+9766	1337317209	Ash of War: Lion's Claw	Ash of War: No Skill	resolved-at-import	source entry 9679
+9767	1337317210	Ash of War: Wild Strikes	Ash of War: No Skill	resolved-at-import	source entry 9679
+9768	1337317211	Ash of War: Stamp (Sweep)	Ash of War: No Skill	resolved-at-import	source entry 9679
+9769	1337317212	Ash of War: Stamp (Upward Cut)	Ash of War: No Skill	resolved-at-import	source entry 9679
+9771	1337317214	Ash of War: Shield Strike	Ash of War: No Skill	resolved-at-import	source entry 9679
+9772	1337317215	Ash of War: Igon's Drake Hunt	Ash of War: No Skill	resolved-at-import	source entry 9679
+9773	1337317216	Ash of War: Rolling Sparks	Ash of War: No Skill	resolved-at-import	source entry 9679
+9774	1337317217	Ash of War: Wall of Sparks	Ash of War: No Skill	resolved-at-import	source entry 9679
+9775	1337317218	Ash of War: Dryleaf Whirlwind	Ash of War: No Skill	resolved-at-import	source entry 9679
+9776	1337317219	Ash of War: Palm Blast	Ash of War: No Skill	resolved-at-import	source entry 9679
+9777	1337317220	Ash of War: Shriek of Sorrow	Ash of War: No Skill	resolved-at-import	source entry 9679
+9778	1337317221	Ash of War: Divine Beast Frost Stomp	Ash of War: No Skill	resolved-at-import	source entry 9679
+9779	1337317222	Ash of War: Ghostflame Call	Ash of War: No Skill	resolved-at-import	source entry 9679
+9780	1337317223	Ash of War: The Poison Flower Blooms Twice	Ash of War: No Skill	resolved-at-import	source entry 9679
+9781	1337317224	Ash of War: Aspects of the Crucible: Wings	Ash of War: No Skill	resolved-at-import	source entry 9679
+9782	1337317225	Ash of War: Blinkbolt	Ash of War: No Skill	resolved-at-import	source entry 9679
+9783	1337317226	Ash of War: Flame Spear	Ash of War: No Skill	resolved-at-import	source entry 9679
+9784	1337317227	Ash of War: Flame Skewer	Ash of War: No Skill	resolved-at-import	source entry 9679
+9785	1337317228	Ash of War: Carian Sovereignty	Ash of War: No Skill	resolved-at-import	source entry 9679
+9786	1337317229	Ash of War: Wing Stance	Ash of War: No Skill	resolved-at-import	source entry 9679
+9787	1337317230	Ash of War: Scattershot Throw	Ash of War: No Skill	resolved-at-import	source entry 9679
+9788	1337317231	Ash of War: Piercing Throw	Ash of War: No Skill	resolved-at-import	source entry 9679
+9789	1337317232	Ash of War: Raging Beast	Ash of War: No Skill	resolved-at-import	source entry 9679
+9790	1337317233	Ash of War: Savage Claws	Ash of War: No Skill	resolved-at-import	source entry 9679
+9791	1337317234	Ash of War: Overhead Stance	Ash of War: No Skill	resolved-at-import	source entry 9679
+9792	1337317235	Ash of War: Swift Slash	Ash of War: No Skill	resolved-at-import	source entry 9679
+9793	1337317236	Ash of War: Blind Spot	Ash of War: No Skill	resolved-at-import	source entry 9679
+9794	1337317237	Ash of War: Spinning Gravity Thrust	Ash of War: No Skill	resolved-at-import	source entry 9679
+9795	1337317238	Ash of War: Savage Lion's Claw	Ash of War: No Skill	resolved-at-import	source entry 9679
+9801	1337208670	Missionary's Cookbook [1]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9802	1337208671	Missionary's Cookbook [2]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9803	1337208672	Missionary's Cookbook [3]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9804	1337208673	Missionary's Cookbook [4]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9805	1337208674	Missionary's Cookbook [5]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9806	1337208675	Missionary's Cookbook [6]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9807	1337208676	Missionary's Cookbook [7]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9808	1337208677	Nomadic warrior's Cookbook [1]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9809	1337208678	Nomadic warrior's Cookbook [2]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9810	1337208679	Nomadic Warrior's Cookbook [3]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9811	1337208680	Nomadic Warrior's Cookbook [4]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9812	1337208681	Nomadic Warrior's Cookbook [5]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9813	1337208682	Nomadic Warrior's Cookbook [6]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9814	1337208683	Nomadic Warrior's Cookbook [7]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9815	1337208684	Nomadic Warrior's Cookbook [8]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9816	1337208685	Nomadic Warrior's Cookbook [9]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9817	1337208686	Nomadic Warrior's Cookbook [10]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9818	1337208687	Nomadic Warrior's Cookbook [11]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9819	1337208688	Nomadic Warrior's Cookbook [12]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9820	1337208689	Nomadic Warrior's Cookbook [13]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9821	1337208690	Nomadic Warrior's Cookbook [14]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9822	1337208691	Nomadic Warrior's Cookbook [15]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9823	1337208692	Nomadic Warrior's Cookbook [16]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9824	1337208693	Nomadic Warrior's Cookbook [17]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9825	1337208694	Nomadic Warrior's Cookbook [18]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9826	1337208695	Nomadic Warrior's Cookbook [19]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9827	1337208696	Nomadic Warrior's Cookbook [20]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9828	1337208697	Nomadic Warrior's Cookbook [21]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9829	1337208698	Nomadic Warrior's Cookbook [22]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9830	1337208699	Nomadic Warrior's Cookbook [23]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9831	1337208700	Nomadic Warrior's Cookbook [24]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9832	1337208701	Armorer's Cookbook [1]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9833	1337208702	Armorer's Cookbook [2]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9834	1337208703	Armorer's Cookbook [3]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9835	1337208704	Armorer's Cookbook [4]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9836	1337208705	Armorer's Cookbook [5]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9837	1337208706	Armorer's Cookbook [6]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9838	1337208707	Armorer's Cookbook [7]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9839	1337208708	Ancient Dragon Apostle's Cookbook [1]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9840	1337208709	Ancient Dragon Apostle's Cookbook [2]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9841	1337208710	Ancient Dragon Apostle's Cookbook [3]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9842	1337208711	Ancient Dragon Apostle's Cookbook [4]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9843	1337208712	Fevor's Cookbook [1]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9844	1337208713	Fevor's Cookbook [2]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9845	1337208714	Fevor's Cookbook [3]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9846	1337208715	Perfumer's Cookbook [1]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9847	1337208716	Perfumer's Cookbook [2]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9848	1337208717	Perfumer's Cookbook [3]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9849	1337208718	Perfumer's Cookbook [4]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9850	1337208719	Glintstone Craftsman's Cookbook [1]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9851	1337208720	Glintstone Craftsman's Cookbook [2]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9852	1337208721	Glintstone Craftsman's Cookbook [3]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9853	1337208722	Glintstone Craftsman's Cookbook [4]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9854	1337208723	Glintstone Craftsman's Cookbook [5]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9855	1337208724	Glintstone Craftsman's Cookbook [6]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9856	1337208725	Glintstone Craftsman's Cookbook [7]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9857	1337208726	Glintstone Craftsman's Cookbook [8]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9858	1337208727	Frenzied's Cookbook [1]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9861	1337316936	Greater Potentate's Cookbook [1]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9862	1337316937	Greater Potentate's Cookbook [2]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9863	1337316938	Greater Potentate's Cookbook [3]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9864	1337316939	Greater Potentate's Cookbook [4]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9865	1337316940	Greater Potentate's Cookbook [5]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9866	1337316941	Greater Potentate's Cookbook [6]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9867	1337316942	Greater Potentate's Cookbook [7]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9868	1337316943	Greater Potentate's Cookbook [8]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9869	1337316944	Greater Potentate's Cookbook [9]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9870	1337316945	Greater Potentate's Cookbook [10]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9871	1337316946	Greater Potentate's Cookbook [11]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9872	1337316947	Greater Potentate's Cookbook [12]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9873	1337316948	Greater Potentate's Cookbook [13]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9874	1337316949	Greater Potentate's Cookbook [14]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9875	1337316950	Loyal Knight's Cookbook	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9876	1337316951	Fire Knight's Cookbook [1]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9877	1337316952	Fire Knight's Cookbook [2]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9878	1337316953	Battlefield Priest's Cookbook [1]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9879	1337316954	Battlefield Priest's Cookbook [2]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9880	1337316955	Battlefield Priest's Cookbook [3]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9881	1337316956	Battlefield Priest's Cookbook [4]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9882	1337316957	Ancient Dragon Knight's Cookbook [1]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9883	1337316958	Ancient Dragon Knight's Cookbook [2]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9884	1337316959	St. Trina Disciple's Cookbook [1]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9885	1337316960	St. Trina Disciple's Cookbook [2]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9886	1337316961	St. Trina Disciple's Cookbook [3]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9887	1337316962	Mad Craftsman's Cookbook [1]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9888	1337316963	Mad Craftsman's Cookbook [2]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9889	1337316964	Mad Craftsman's Cookbook [3]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9890	1337316965	Grave Keeper's Cookbook [1]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9891	1337316966	Grave Keeper's Cookbook [2]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9892	1337316967	Tibia's Cookbook	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9893	1337316968	Finger-Weaver's Cookbook [1]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9894	1337316969	Finger-Weaver's Cookbook [2]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9895	1337316970	Antiquity Scholar's Cookbook [1]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9896	1337316971	Antiquity Scholar's Cookbook [2]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9897	1337316972	Forager Brood Cookbook [1]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9898	1337316973	Forager Brood Cookbook [2]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9899	1337316974	Forager Brood Cookbook [3]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9900	1337316975	Forager Brood Cookbook [4]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9901	1337316976	Forager Brood Cookbook [5]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9902	1337316977	Forager Brood Cookbook [6]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9903	1337316978	Forager Brood Cookbook [7]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9904	1337316979	Igon's Cookbook [1]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9905	1337316980	Igon's Cookbook [2]	Frenzied's Cookbook [2]	resolved-at-import	source entry 9859
+9912	1337208341	Map: NE	Map: N	resolved-at-import	source entry 9911
+9913	1337208333	Map: SE	Map: N	resolved-at-import	source entry 9911
+9914	1337208334	Map: NW	Map: N	resolved-at-import	source entry 9911
+9915	1337208335	Map: SW	Map: N	resolved-at-import	source entry 9911
+9916	1337208336	Map: Center	Map: N	resolved-at-import	source entry 9911
+9917	1337208337	Map: Limgrave, East	Map: N	resolved-at-import	source entry 9911
+9918	1337208338	Map: Weeping Peninsula	Map: N	resolved-at-import	source entry 9911
+9919	1337208339	Map: Limgrave, West	Map: N	resolved-at-import	source entry 9911
+9920	1337208342	Map: Liurnia, West	Map: N	resolved-at-import	source entry 9911
+9921	1337208343	Map: Liurnia, North	Map: N	resolved-at-import	source entry 9911
+9922	1337208344	Map: Liurnia, East	Map: N	resolved-at-import	source entry 9911
+9923	1337208345	Map: Leyndell, Royal Capital	Map: N	resolved-at-import	source entry 9911
+9924	1337208346	Map: Altus Plateur	Map: N	resolved-at-import	source entry 9911
+9925	1337208347	Map: Mt. Gelmir	Map: N	resolved-at-import	source entry 9911
+9926	1337208348	Map: Dragonbarrow	Map: N	resolved-at-import	source entry 9911
+9927	1337208349	Map: Caelid	Map: N	resolved-at-import	source entry 9911
+9928	1337208350	Map: Mountaintops of the Giants, North	Map: N	resolved-at-import	source entry 9911
+9929	1337208351	Map: Mountaintops of the Giants, East	Map: N	resolved-at-import	source entry 9911
+9930	1337208352	Map: Mountaintops of the Giants, West	Map: N	resolved-at-import	source entry 9911
+9931	1337208353	Map: Siofra River	Map: N	resolved-at-import	source entry 9911
+9932	1337208354	Map: Mohgwyn Palace	Map: N	resolved-at-import	source entry 9911
+9933	1337208355	Map: Lake of Rot	Map: N	resolved-at-import	source entry 9911
+9934	1337208356	Map: Ainsel River	Map: N	resolved-at-import	source entry 9911
+9935	1337208357	Map: Deeprooth Depths	Map: N	resolved-at-import	source entry 9911
+9936	1337208358	Map: Stormfoot Catacombs	Map: N	resolved-at-import	source entry 9911
+9937	1337208359	Map: Fringefolk Hero's Cave	Map: N	resolved-at-import	source entry 9911
+9940	1337314529	Map Abyss	Map Rauh Ruins	resolved-at-import	source entry 9944
+9941	1337314508	Map Gracesite Plain	Map Rauh Ruins	resolved-at-import	source entry 9944
+9942	1337314582	Map Scada Altus	Map Rauh Ruins	resolved-at-import	source entry 9944
+9943	1337314818	Map Southern Shore	Map Rauh Ruins	resolved-at-import	source entry 9944
+9952	1337208273	Limgrave	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+9953	1337208274	Limgrave	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+9954	1337208250	The First Step	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+9955	1337208028	Church of Elleh	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+9956	1337208106	Gatefront	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+9957	1337208265	Waypoint Ruins Cellar	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+9958	1337207990	Artist's Shack (Limgrave)	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+9959	1337208254	Third Church of Marika	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+9960	1337208096	Fort Haight West	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+9961	1337207976	Agheel Lake South	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+9962	1337207975	Agheel Lake North	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+9963	1337208027	Church of Dragon Communion	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+9964	1337208214	Seaside Ruins	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+9965	1337208163	Mistwood Outskirts	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+9966	1337208169	Murkwater Coast	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+9967	1337208245	Summonwater Village Outskirts	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+9968	1337208238	Stormfoot Catacombs	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+9969	1337208167	Murkwater Catacombs	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+9970	1337208118	Groveside Cave	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+9971	1337208037	Coastal Cave	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+9972	1337208168	Murkwater Cave	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+9973	1337208128	Highroad Cave	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+9974	1337208146	Limgrave Tunnels	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+9975	1337208275	Stranded Graveyard	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+9976	1337208023	Cave of Knowledge	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+9977	1337208242	Stranded Graveyard	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+9978	1337208276	Stormhill	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+9979	1337208239	Stormhill Shack	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+9980	1337208019	Castleward Tunnel	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+9981	1337208158	Margit, the Fell Omen	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+9982	1337208264	Warmaster's Shack	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+9983	1337208210	Saintsbridge	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+9984	1337208046	Deathtouched Catacombs	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+9985	1337208145	Limgrave Tower Bridge	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+9986	1337208053	Divine Tower of Limgrave	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+9987	1337208277	Weeping Peninsula	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+9988	1337208030	Church of Pilgrimage	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+9989	1337208016	Castle Morne Rampart	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+9990	1337208255	Tombsward	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+9991	1337208232	South of the Lookout Tower	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+9992	1337207977	Ailing Village Outskirts	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+9993	1337208001	Beside the Crater-Pocked Glade	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+9994	1337208134	Isolated Merchant's Shack (Limgrave)	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+9995	1337208097	Fourth Church of Marika	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+9996	1337208009	Bridge of Sacrifice	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+9997	1337208015	Castle Morne Lift	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+9998	1337207998	Behind The Castle	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+9999	1337208003	Beside the Rampart Gaol	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10000	1337208165	Morne Moangrave	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10001	1337208129	Impaler's Catacombs	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10002	1337208256	Tombsward Catacombs	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10003	1337208072	Earthbore Cave	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10004	1337208257	Tombsward Cave	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10005	1337208166	Morne Tunnel	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10006	1337208278	Stormveil Castle	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10007	1337208241	Stormveil Main Gate	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10008	1337208107	Gateside Chamber	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10009	1337208240	Stormveil Cliffside	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10010	1337208187	Rampart Tower	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10011	1337208144	Liftside Chamber	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10012	1337208215	Secluded Cell	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10013	1337208112	Godrick the Grafted	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10014	1337208280	Liurnia of the Lakes	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10015	1337208279	Liurnia of the Lakes	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10016	1337208138	Lake-Facing Cliffs	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10017	1337208140	Laskyar Ruins	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10018	1337208149	Liurnia Lake Shore	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10019	1337207972	Academy Gate Town	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10020	1337207991	Artist's Shack (Liurnia of the Lakes)	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10021	1337208076	Eastern Liurnia Lake Shore	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10022	1337208104	Gate Town Bridge	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10023	1337208147	Liurnia Highway North	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10024	1337208148	Liurnia Highway South	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10025	1337208152	Main Academy Gate	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10026	1337208211	Scenic Isle	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10027	1337208233	South Raya Lucaria Gate	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10028	1337208206	Ruined Labyrinth	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10029	1337208006	Boilprawn Shack	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10030	1337208035	Church of Vows	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10031	1337208041	Converted Tower	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10032	1337208077	Eastern Tableland	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10033	1337208082	Fallen Ruins of the Lake	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10034	1337208087	Folly on the Lake	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10035	1337208136	Jarburg	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10036	1337208159	Mausoleum Compound	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10037	1337208189	Ranni's Chamber	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10038	1337208196	Revenger's Shack	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10039	1337208227	Slumbering Wolf's Shack	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10040	1337208260	Village of the Albinaurics	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10041	1337208045	Crystalline Woods	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10042	1337208074	East Gate Bridge Trestle	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10043	1337208089	Foot of the Four Belfries	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10044	1337208105	Gate Town North	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10045	1337208153	Main Caria Manor Gate	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10046	1337208156	Manor Lower Level	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10047	1337208157	Manor Upper Level	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10048	1337208175	Northern Liurnia Lake Shore	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10049	1337208199	Road to the Manor	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10050	1337208203	Royal Moongazing Grounds	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10051	1337208231	Sorcerer's Isle	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10052	1337208249	Temple Quarter	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10053	1337208251	The Four Belfries	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10054	1337207971	Academy Crystal Cave	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10055	1337207997	Behind Caria Manor	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10056	1337208005	Black Knife Catacombs	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10057	1337208036	Cliffbottom Catacombs	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10058	1337208139	Lakeside Crystal Cave	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10059	1337208150	Liurnia Tower Bridge	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10060	1337208190	Ranni's Rise	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10061	1337208191	Ravine-Veiled Village	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10062	1337208192	Raya Lucaria Crystal Tunnel	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10063	1337208200	Road's End Catacombs	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10064	1337208237	Stillwater Cave	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10065	1337208243	Study Hall Entrance	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10066	1337208253	The Ravine	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10067	1337208054	Divine Tower of Liurnia	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10068	1337208281	Bellum Highway	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10069	1337207999	Bellum Church	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10070	1337208029	Church of Inhibition	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10071	1337208075	East Raya Lucaria Gate	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10072	1337208101	Frenzied Flame Village Outskirts	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10073	1337208114	Grand Lift of Dectus	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10074	1337208282	Ruin-Strewn Precipice	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10075	1337208151	Magma Wyrm	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10076	1337208204	Ruin-Strewn Precipice	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10077	1337208205	Ruin-Strewn Precipice Overlook	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10078	1337208283	Moonlight Altar	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10079	1337207982	Altar South	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10080	1337208021	Cathedral of Manus Celes	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10081	1337208164	Moonlight Altar	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10082	1337209025	Academy of Raya Lucaria	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10083	1337208032	Church of the Cuckoo	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10084	1337208047	Debate Parlour	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10085	1337208193	Raya Lucaria Grand Library	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10086	1337208212	Schoolhouse Classroom	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10087	1337209026	Altus Plateau	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10088	1337208287	Altus Plateau	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10089	1337207969	Abandoned Coffin	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10090	1337207983	Altus Highway Junction	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10091	1337207984	Altus Plateau	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10092	1337208007	Bower of Bounty	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10093	1337208081	Erdtree-Gazing Hill	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10094	1337208091	Forest-Spanning Greatbridge	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10095	1337208188	Rampartside Path	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10096	1337208198	Road of Iniquity Side Path	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10097	1337208223	Shaded Castle Inner Gate	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10098	1337208224	Shaded Castle Ramparts	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10099	1337208267	Windmill Heights	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10100	1337208268	Windmill Village	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10101	1337207985	Altus Tunnel	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10102	1337208014	Castellan's Hall	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10103	1337208176	Old Altus Tunnel	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10104	1337208181	Perfumer's Grotto	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10105	1337208208	Sage's Cave	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10106	1337208209	Sainted Hero's Grave	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10107	1337208259	Unsightly Catacombs	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10108	1337208288	Mt. Gelmir	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10109	1337208008	Bridge of Iniquity	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10110	1337208042	Craftsman's Shack	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10111	1337208086	First Mt. Gelmir Campsite	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10112	1337208108	Gelmir Hero's Grave	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10113	1337208171	Ninth Mt. Gelmir Campsite	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10114	1337208183	Primeval Sorcerer Azur	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10115	1337208197	Road of Iniquity	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10116	1337208216	Seethewater Cave	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10117	1337208217	Seethewater River	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10118	1337208218	Seethewater Terminus	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10119	1337208261	Volcano Cave	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10120	1337208270	Wyndham Catacombs	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10121	1337208289	Leyndell, Royal Capital	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10122	1337207995	Auriza Side Tomb	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10123	1337207996	Auzira Hero's Grave	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10124	1337208013	Capital Rampart	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10125	1337208057	Divine Tower of West Altus	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10126	1337208058	Divine Tower of West Altus: Gate	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10127	1337208126	Hermit Merchant's Shack	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10128	1337208162	Minor Eerdtree Church	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10129	1337208178	Outer Wall Battleground	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10130	1337208179	Outer Wall Phantom Tree	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10131	1337208213	Sealed Tunnel	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10132	1337208290	Volcano Manor	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10133	1337207970	Abductor Virgin	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10134	1337207994	Audience Pathway	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10135	1337208119	Guest Hall	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10136	1337208185	Prison Town Church	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10137	1337208207	Rykard, Lord of Blasphemy	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10138	1337208244	Subterranean Inquisition Chamber	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10139	1337208248	Temple of Eiglay	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10140	1337208262	Volcano Manor	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10141	1337308974	Leyndell, Royal Capiral	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10142	1337212562	East Capital Rampart 	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10143	1337212483	Avenue Balcony	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10144	1337212643	Lower Capital Church	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10145	1337212760	West Capital Rampart	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10146	1337212588	Fortified Manor, First Floor	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10147	1337212538	Divine Bridge	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10148	1337212571	Erdtree Sanctuary	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10149	1337212568	Elden Throne	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10150	1337212680	Queen's Bedchamber (Royal Capital)	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10151	1337208295	Caelid	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10152	1337208296	Caelid	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10153	1337208010	Caelem Ruins	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10154	1337208012	Caelid Highway South	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10155	1337208020	Cathedral of Dragon Communion	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10156	1337208025	Chair-Crypt of Sellia	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10157	1337208034	Church of the Plague	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10158	1337208095	Fort Gael North	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10159	1337208202	Rotview Balcony	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10160	1337208219	Sellia Backstreets	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10161	1337208222	Sellia Under-Stair	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10162	1337208228	Smoldering Church	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10163	1337208229	Smoldering Wall	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10164	1337208234	Southern Aeonia Swamp Bank	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10165	1337207968	Abandoned Cave	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10166	1337208011	Caelid Catacombs	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10167	1337208026	Chamber Outside the Plaza	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10168	1337208048	Deep Siofra Well	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10169	1337208102	Gael Tunnel	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10170	1337208103	Gaol Cave	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10171	1337208130	Impassable Greatbridge	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10172	1337208161	Minor Eerdtree Catacombs	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10173	1337208194	Rear Gael Tunnel Entrance	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10174	1337208195	Redmane Castle Plaza	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10175	1337208220	Sellia Crystal Tunnel	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10176	1337208236	Starscourge Radahn	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10177	1337208263	War-Dead Catacombs	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10178	1337208297	Swamp of Aeonia	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10179	1337207974	Aeonia Swamp Shore	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10180	1337207993	Astray from Caelid Highway North	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10181	1337208125	Heart of Aenoia	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10182	1337208131	Inner Aeonia	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10183	1337208298	Greyoll's Dragonbarrow	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10184	1337208004	Bestial Sanctum	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10185	1337208051	Divine Tower of Caelid: Basement	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10186	1337208052	Divine Tower of Caelid: Center	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10187	1337208064	Dragonbarrow Cave	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10188	1337208065	Dragonbarrow Fork	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10189	1337208066	Dragonbarrow West	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10190	1337208083	Farum Greatbridge	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10191	1337208094	Fort Faroth	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10192	1337208133	Isolated Divine Tower	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10193	1337208135	Isolated Merchant's Shack (Greyoll's Dragonbarrow)	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10194	1337208141	Lenne's Rise	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10195	1337208221	Sellia Hideaway	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10196	1337208299	Mountaintops of the Giants	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10197	1337208300	Forbiden Lands	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10198	1337208055	Divine Tower of the East Altus	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10199	1337208056	Divine Tower of the East Altus: Gate	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10200	1337208090	Forbidden Lands	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10201	1337208115	Grand Lift of Rold	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10202	1337208127	Hidden Path to the Haligtree	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10203	1337208301	Mountaintops of the Giants	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10204	1337207987	Ancient Snow Valley Ruins	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10205	1337208017	Castle Sol Main Gate	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10206	1337208018	Castle Sol Rooftop	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10207	1337208033	Church of the Eclipse	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10208	1337208085	First Church of Marika	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10209	1337208099	Freezing Lake	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10210	1337208230	Snow Valley Ruins Overlook	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10211	1337208235	Spiritcaller's Cave	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10212	1337208266	Whiteridge Road	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10213	1337208272	Zamor Ruins	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10214	1337208302	Flame Peak	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10215	1337208031	Church of Repose	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10216	1337208084	Fire Giant	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10217	1337208088	Foot of the Forge	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10218	1337208092	Forge of the Giants	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10219	1337208109	Giant's Gravepost	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10220	1337208110	Giant's Mountaintop Catacombs	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10221	1337208111	Giant-Conquering Hero's Grave	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10222	1337208303	Consecrated Snowfield	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10223	1337207988	Apostate Derelict	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10224	1337208024	Cave of the Forlorn	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10225	1337208039	Consecrated Snowfield	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10226	1337208040	Consecrated Snowfield Catacombs	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10227	1337208132	Inner Consecrated Snowfield	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10228	1337208177	Ordina, Liturgical Town	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10229	1337208271	Yelough Anix Tunnel	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10230	1337208304	Miquella's Haligtree	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10231	1337208305	Miquella's Haligtree	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10232	1337208120	Haligtree Canopy	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10233	1337208121	Haligtree Promenade	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10234	1337208123	Haligtree Town	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10235	1337208124	Haligtree Town Plaza	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10236	1337208306	Elphael, Brace of the Haligtree	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10237	1337208069	Drainage Channel	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10238	1337208079	Elphael Inner Wall	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10239	1337208122	Haligtree Roots	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10240	1337208154	Malenia, Godess of Rot	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10241	1337208182	Prayer Room	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10242	1337208307	Crumbling Farum Azula	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10243	1337208002	Beside the great Bridge	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10244	1337208043	Crumbling Beast Grave	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10245	1337208044	Crumbling Beast Grave Depths	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10246	1337208059	Dragon Temple	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10247	1337208060	Dragon Temple Altar	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10248	1337208061	Dragon Temple Lift	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10249	1337208062	Dragon Temple Rooftop	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10250	1337208063	Dragon Temple Transept	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10251	1337208068	Dragonlord Placidusax	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10252	1337208155	Maliketh, the Black Blade	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10253	1337208247	Tempest-Facing Balcony	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10254	1337208308	Underground	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10255	1337208309	Ainsel River	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10256	1337208310	Ainsel River	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10257	1337207978	Ainsel River Downstream	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10258	1337207980	Ainsel River Sluice Gate	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10259	1337207981	Ainsel River Well Depths	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10260	1337207992	Astel, Naturalborn of the Void	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10261	1337208067	Dragonkin Soldier of Nokstella	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10262	1337208311	Ainsel River Main	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10263	1337207979	Ainsel River Main	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10264	1337208174	Nokstella, Eternal City	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10265	1337208173	Nokstella Waterfall Basin	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10266	1337208312	Lake of Rot	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10267	1337208113	Grand Cloister	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10268	1337208137	Lake of Rot Shoreside	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10269	1337208313	Nokron, Eternal City	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10270	1337208314	Nokron, Eternal City	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10271	1337208172	Nokron, Eternal City	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10272	1337207986	Ancestral Woods	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10273	1337207989	Aqueduct-Facing Cliffs	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10274	1337208116	Great Waterfall Basin	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10275	1337208160	Mimic Tear	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10276	1337208170	Night's Sacred Ground	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10277	1337208315	Siofra River	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10278	1337208000	Below the Well	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10279	1337208225	Siofra River Bank	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10280	1337208226	Siofra River Well Depths	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10281	1337208269	Worshippers' Woods	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10282	1337208316	Mohgwyn Palace	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10283	1337208038	Cocoon of the Empyrean	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10284	1337208070	Dynasty Mausoleum Entrance	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10285	1337208071	Dynasty Mausoleum Midpoint	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10286	1337208180	Palace Approach Ledge-Road	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10287	1337208317	Deeproot Depths	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10288	1337207973	Across the Roots	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10289	1337208049	Deeproot Depths	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10290	1337208117	Great Waterfall Crest	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10291	1337208184	Prince of Death's Throne	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10292	1337208201	Root-Facing Cliffs	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10293	1337208252	The Nameless Eternal City	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10295	1337208291	Leyndell, Royal Capital (Ash)	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10296	1337208292	Subterranean Shunning-Grounds	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10297	1337208022	Cathedral of the Forsaken	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10298	1337208093	Forsaken Depths	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10299	1337208100	Frenzied Flame Proscription	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10300	1337208143	Leyndell Catacombs	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10301	1337208258	Underground Roadside	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10302	1337208293	Leyndell, Ashen Capital	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10303	1337208050	Divine Bridge	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10304	1337208073	East Capital Rampart	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10305	1337208078	Elden Throne	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10306	1337208080	Erdtree Sanctuary	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10307	1337208142	Leyendell, Capital of Ash	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10308	1337208186	Queen's Bedchamber	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10309	1337208294	Stone Platform	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10310	1337208098	Fractured Marika	Table of Lost Grace / Roundtable Hold	resolved-at-import	source entry 9951
+10314	1337314505	Gravesite Plain	Rest of the Dead Dragon	resolved-at-import	source entry 10355
+10315	1337314512	Scorched Ruins	Rest of the Dead Dragon	resolved-at-import	source entry 10355
+10316	1337314550	Three Path Cross	Rest of the Dead Dragon	resolved-at-import	source entry 10355
+10317	1337314552	Greatbridge North	Rest of the Dead Dragon	resolved-at-import	source entry 10355
+10318	1337314551	Main Gate Cross	Rest of the Dead Dragon	resolved-at-import	source entry 10355
+10319	1337314513	Cliffroad Terminus	Rest of the Dead Dragon	resolved-at-import	source entry 10355
+10320	1337314554	Castle Front	Rest of the Dead Dragon	resolved-at-import	source entry 10355
+10321	1337314546	Pillar Path Cross	Rest of the Dead Dragon	resolved-at-import	source entry 10355
+10322	1337314547	Pillar Path Waypoint	Rest of the Dead Dragon	resolved-at-import	source entry 10355
+10323	1337314549	Ellac River Cave	Rest of the Dead Dragon	resolved-at-import	source entry 10355
+10324	1337314507	Ellac River Downstream	Rest of the Dead Dragon	resolved-at-import	source entry 10355
+10325	1337314588	Fog Rift Catacombs	Rest of the Dead Dragon	resolved-at-import	source entry 10355
+10326	1337314593	Belurat Gaol	Rest of the Dead Dragon	resolved-at-import	source entry 10355
+10327	1337314548	Ruined Forge Lava Intake	Rest of the Dead Dragon	resolved-at-import	source entry 10355
+10328	1337314514	Dragon's Pit	Rest of the Dead Dragon	resolved-at-import	source entry 10355
+10329	1337314515	Dragon's Pit Terminus	Rest of the Dead Dragon	resolved-at-import	source entry 10355
+10330	1337314838	Castle Ensis	Rest of the Dead Dragon	resolved-at-import	source entry 10355
+10331	1337314570	Castle Ensis Checkpoint	Rest of the Dead Dragon	resolved-at-import	source entry 10355
+10332	1337314556	Castle Lord's Chamber	Rest of the Dead Dragon	resolved-at-import	source entry 10355
+10333	1337314569	Ensis Moongazing Grounds (Twin Moon Knight)	Rest of the Dead Dragon	resolved-at-import	source entry 10355
+10334	1337314839	Cerulean Coast	Rest of the Dead Dragon	resolved-at-import	source entry 10355
+10335	1337314525	Cerulean Coast	Rest of the Dead Dragon	resolved-at-import	source entry 10355
+10336	1337314526	Cerulean Coast West	Rest of the Dead Dragon	resolved-at-import	source entry 10355
+10337	1337314819	Cerulean Coast Cross	Rest of the Dead Dragon	resolved-at-import	source entry 10355
+10338	1337314821	The Fissure	Rest of the Dead Dragon	resolved-at-import	source entry 10355
+10339	1337314521	Finger Ruins of Rhia	Rest of the Dead Dragon	resolved-at-import	source entry 10355
+10340	1337314840	Charo's Hidden Grave	Rest of the Dead Dragon	resolved-at-import	source entry 10355
+10341	1337314524	Charo's Hidden Grave	Rest of the Dead Dragon	resolved-at-import	source entry 10355
+10342	1337314506	Lamenter's Goall	Rest of the Dead Dragon	resolved-at-import	source entry 10355
+10343	1337314841	Stone Coffin Fissure	Rest of the Dead Dragon	resolved-at-import	source entry 10355
+10344	1337314822	Stone Coffin Fissure	Rest of the Dead Dragon	resolved-at-import	source entry 10355
+10345	1337314823	Fissure Cross	Rest of the Dead Dragon	resolved-at-import	source entry 10355
+10346	1337314820	Fissure Waypoint	Rest of the Dead Dragon	resolved-at-import	source entry 10355
+10347	1337314824	Fissure Depths	Rest of the Dead Dragon	resolved-at-import	source entry 10355
+10348	1337314834	Garden of Deep Purple	Rest of the Dead Dragon	resolved-at-import	source entry 10355
+10349	1337314842	Foot of the Jagged Peak	Rest of the Dead Dragon	resolved-at-import	source entry 10355
+10350	1337314520	Grand Altar of Dragon Communion	Rest of the Dead Dragon	resolved-at-import	source entry 10355
+10351	1337314533	Foot of the Jagged Peak	Rest of the Dead Dragon	resolved-at-import	source entry 10355
+10352	1337314843	Jagged Peak	Rest of the Dead Dragon	resolved-at-import	source entry 10355
+10353	1337314535	Jagged Peak Mountainside	Rest of the Dead Dragon	resolved-at-import	source entry 10355
+10354	1337314536	Jagged Peak Summit	Rest of the Dead Dragon	resolved-at-import	source entry 10355
+10358	1337314591	Belrat Tower Settlement	Three Path Cross	resolved-at-import	source entry 10355
+10359	1337314590	Small Private Altar	Three Path Cross	resolved-at-import	source entry 10355
+10360	1337314594	Stagefront	Three Path Cross	resolved-at-import	source entry 10355
+10363	1337314600	Enir Ilim Outer Wall	Three Path Cross	resolved-at-import	source entry 10355
+10364	1337314598	First Rise	Three Path Cross	resolved-at-import	source entry 10355
+10365	1337314599	Spiral Rise	Three Path Cross	resolved-at-import	source entry 10355
+10366	1337314592	Cleansing Chamber Anteroom	Three Path Cross	resolved-at-import	source entry 10355
+10367	1337314596	Divine Gate Front Staircase	Three Path Cross	resolved-at-import	source entry 10355
+10370	1337314613	Viaduct Minor Tower	Three Path Cross	resolved-at-import	source entry 10355
+10371	1337314611	Rauh Ancient Ruins East	Three Path Cross	resolved-at-import	source entry 10355
+10372	1337314605	Rauh Ancient Ruins West	Three Path Cross	resolved-at-import	source entry 10355
+10373	1337314601	Ancient Ruins Grand Stairway	Three Path Cross	resolved-at-import	source entry 10355
+10374	1337314603	Church of the Bud Main Entrance	Three Path Cross	resolved-at-import	source entry 10355
+10375	1337314739	Church of the Bud	Three Path Cross	resolved-at-import	source entry 10355
+10376	1337314589	Rivermouth Cave	Three Path Cross	resolved-at-import	source entry 10355
+10378	1337314614	Ancient Ruins Base	Three Path Cross	resolved-at-import	source entry 10355
+10379	1337314606	Temple Town Ruins	Three Path Cross	resolved-at-import	source entry 10355
+10380	1337314612	Ravine North	Three Path Cross	resolved-at-import	source entry 10355
+10381	1337314604	Scorpion River Catacombs	Three Path Cross	resolved-at-import	source entry 10355
+10382	1337314615	Taylew's Ruined Forge	Three Path Cross	resolved-at-import	source entry 10355
+10385	1337314571	Highroad Cross	Three Path Cross	resolved-at-import	source entry 10355
+10386	1337314581	Scadu Altus West	Three Path Cross	resolved-at-import	source entry 10355
+10387	1337314572	Moorth Ruins	Three Path Cross	resolved-at-import	source entry 10355
+10388	1337314544	Moorth Highway South	Three Path Cross	resolved-at-import	source entry 10355
+10389	1337314541	Fort of Reprimand	Three Path Cross	resolved-at-import	source entry 10355
+10390	1337314540	Behind the Fort of Reprimand	Three Path Cross	resolved-at-import	source entry 10355
+10391	1337314543	Saduview Cross	Three Path Cross	resolved-at-import	source entry 10355
+10392	1337314573	Bonny Village	Three Path Cross	resolved-at-import	source entry 10355
+10393	1337314575	Bridge Leading to the Village	Three Path Cross	resolved-at-import	source entry 10355
+10394	1337314579	Church District Highroad	Three Path Cross	resolved-at-import	source entry 10355
+10395	1337314576	Cathedral of Manus Metyr	Three Path Cross	resolved-at-import	source entry 10355
+10397	1337314580	Castle Watering Hole	Three Path Cross	resolved-at-import	source entry 10355
+10398	1337314577	Recluses River Upstream	Three Path Cross	resolved-at-import	source entry 10355
+10399	1337314574	Recluses River Downstream	Three Path Cross	resolved-at-import	source entry 10355
+10400	1337314539	Darklight Catacombs	Three Path Cross	resolved-at-import	source entry 10355
+10401	1337314542	Bonny Gaol	Three Path Cross	resolved-at-import	source entry 10355
+10402	1337314555	Ruined Forge of Starfall Past	Three Path Cross	resolved-at-import	source entry 10355
+10404	1337314527	Abyssal Woods	Three Path Cross	resolved-at-import	source entry 10355
+10405	1337314780	Forsaken Graveyard	Finger Birthing Grounds	resolved-at-import	source entry 10396
+10407	1337314534	Church Ruins	Three Path Cross	resolved-at-import	source entry 10355
+10408	1337314545	Divided Falls	Three Path Cross	resolved-at-import	source entry 10355
+10410	1337314516	Manse Hall	Three Path Cross	resolved-at-import	source entry 10355
+10411	1337314517	Midra's Library	Three Path Cross	resolved-at-import	source entry 10355
+10412	1337314518	Second Floor Chamber	Three Path Cross	resolved-at-import	source entry 10355
+10413	1337314794	Discussion Chamber	Finger Birthing Grounds	resolved-at-import	source entry 10396
+10416	1337314617	Shadow Keep Main Gate	Three Path Cross	resolved-at-import	source entry 10355
+10419	1337314620	Church District Entrance	Three Path Cross	resolved-at-import	source entry 10355
+10420	1337314619	Sunken Chapel	Three Path Cross	resolved-at-import	source entry 10355
+10421	1337314629	Tree Worship Passage	Three Path Cross	resolved-at-import	source entry 10355
+10422	1337314631	Tree Worship Sanctum	Three Path Cross	resolved-at-import	source entry 10355
+10424	1337314636	Storehouse First Floor 	Three Path Cross	resolved-at-import	source entry 10355
+10425	1337314624	Storehouse Fourth Floor	Three Path Cross	resolved-at-import	source entry 10355
+10426	1337314625	Storehouse Seventh Floor	Three Path Cross	resolved-at-import	source entry 10355
+10427	1337314626	Dark Chamber Entrance	Three Path Cross	resolved-at-import	source entry 10355
+10428	1337314622	Storehouse Back Section	Three Path Cross	resolved-at-import	source entry 10355
+10429	1337314621	Storehouse Loft	Three Path Cross	resolved-at-import	source entry 10355
+10430	1337314616	West Rampart	Three Path Cross	resolved-at-import	source entry 10355
+10431	1337314714	Messmer's Dark Chamber	Main Gate Plaza	resolved-at-import	source entry 10417
+10433	1337314668	Scaduview	Main Gate Plaza	resolved-at-import	source entry 10417
+10434	1337314628	Shadow Keep Back Gate	Three Path Cross	resolved-at-import	source entry 10355
+10435	1337314689	Scadutree Base	Main Gate Plaza	resolved-at-import	source entry 10417
+10436	1337314630	Hinterland	Three Path Cross	resolved-at-import	source entry 10355
+10437	1337314634	Hinterland Bridge	Three Path Cross	resolved-at-import	source entry 10355
+10438	1337314635	Fingerstone Hill	Three Path Cross	resolved-at-import	source entry 10355
+10600	1337309347	Stormhill Evergaol	Siofra River Well	resolved-at-import	source entry 10599
+10601	1337309345	Forlorn Hound Evergaol	Siofra River Well	resolved-at-import	source entry 10599
+10602	1337309207	Stormhill Shack	Siofra River Well	resolved-at-import	source entry 10599
+10603	1337309348	Warmaster´s Shack	Siofra River Well	resolved-at-import	source entry 10599
+10604	1337309349	Artist´s Shack	Siofra River Well	resolved-at-import	source entry 10599
+10605	1337309376	Divine Tower of Limgrave	Siofra River Well	resolved-at-import	source entry 10599
+10606	1337309375	Limgrave Tunnels	Siofra River Well	resolved-at-import	source entry 10599
+10607	1337309374	Highroad Cave	Siofra River Well	resolved-at-import	source entry 10599
+10608	1337309373	Coastal Cave	Siofra River Well	resolved-at-import	source entry 10599
+10609	1337309372	Groveside Cave	Siofra River Well	resolved-at-import	source entry 10599
+10610	1337309370	Murkwater Catacombs	Siofra River Well	resolved-at-import	source entry 10599
+10611	1337309369	Deathtouched Catacombs	Siofra River Well	resolved-at-import	source entry 10599
+10612	1337309425	Murkwater Cave	Siofra River Well	resolved-at-import	source entry 10599
+10613	1337309402	Summonwater Village	Siofra River Well	resolved-at-import	source entry 10599
+10614	1337309403	Gatefront Ruins	Siofra River Well	resolved-at-import	source entry 10599
+10615	1337309404	Dragon-Burnt Ruins	Siofra River Well	resolved-at-import	source entry 10599
+10616	1337309405	Waypoint Ruins	Siofra River Well	resolved-at-import	source entry 10599
+10617	1337309406	Mistwood Ruins	Siofra River Well	resolved-at-import	source entry 10599
+10618	1337309407	Third Chuch of Marika	Siofra River Well	resolved-at-import	source entry 10599
+10619	1337309408	Church of Dragon Communion	Siofra River Well	resolved-at-import	source entry 10599
+10620	1337309409	Church of Elleh	Siofra River Well	resolved-at-import	source entry 10599
+10621	1337309490	Limgrave Colloseum	Siofra River Well	resolved-at-import	source entry 10599
+10622	1337309342	Weeping  Peninsula 	Siofra River Well	resolved-at-import	source entry 10599
+10623	1337309344	Fort Haight	Siofra River Well	resolved-at-import	source entry 10599
+10624	1337309343	Bridge of Sacrifice	Siofra River Well	resolved-at-import	source entry 10599
+10625	1337309352	Oridys´s Rise	Siofra River Well	resolved-at-import	source entry 10599
+10626	1337309354	Ailing Village	Siofra River Well	resolved-at-import	source entry 10599
+10627	1337309357	Isolated Mechant´s Shack	Siofra River Well	resolved-at-import	source entry 10599
+10628	1337309356	Callu Baptismal Church	Siofra River Well	resolved-at-import	source entry 10599
+10629	1337309355	Church of Pilgrimage	Siofra River Well	resolved-at-import	source entry 10599
+10630	1337309353	Fourth Church of Marika	Siofra River Well	resolved-at-import	source entry 10599
+10631	1337309368	Castle Morne	Siofra River Well	resolved-at-import	source entry 10599
+10632	1337309367	Demi-Human Forest Ruins	Siofra River Well	resolved-at-import	source entry 10599
+10633	1337309366	Tombsward Ruins	Siofra River Well	resolved-at-import	source entry 10599
+10634	1337309365	Witchbane Ruins	Siofra River Well	resolved-at-import	source entry 10599
+10635	1337309363	Weeping Evergaol	Siofra River Well	resolved-at-import	source entry 10599
+10636	1337309362	Tower of Return	Siofra River Well	resolved-at-import	source entry 10599
+10637	1337309361	Forest Lookout Tower	Siofra River Well	resolved-at-import	source entry 10599
+10638	1337309371	Tombsward Cave	Siofra River Well	resolved-at-import	source entry 10599
+10639	1337309423	Morne Tunnel	Siofra River Well	resolved-at-import	source entry 10599
+10640	1337309424	Earthbone Cave	Siofra River Well	resolved-at-import	source entry 10599
+10641	1337309410	Impaler´s Catacombs	Siofra River Well	resolved-at-import	source entry 10599
+10642	1337309411	Tombsward Catacombs	Siofra River Well	resolved-at-import	source entry 10599
+10643	1337309351	Caelid 	Siofra River Well	resolved-at-import	source entry 10599
+10644	1337309426	Forsaken Ruins	Siofra River Well	resolved-at-import	source entry 10599
+10645	1337309427	Church of the Plague	Siofra River Well	resolved-at-import	source entry 10599
+10646	1337309428	Cathedral of Dragon Communion	Siofra River Well	resolved-at-import	source entry 10599
+10647	1337309429	Smoldering Church	Siofra River Well	resolved-at-import	source entry 10599
+10648	1337309432	Sellia Crystal Tunnel	Siofra River Well	resolved-at-import	source entry 10599
+10649	1337309433	Gael Tunnel	Siofra River Well	resolved-at-import	source entry 10599
+10650	1337309435	Swamp Lookout Tower	Siofra River Well	resolved-at-import	source entry 10599
+10651	1337309436	Fort Gael	Siofra River Well	resolved-at-import	source entry 10599
+10652	1337309437	Gowry´s Shack	Siofra River Well	resolved-at-import	source entry 10599
+10653	1337309438	Shack of the Rotting	Siofra River Well	resolved-at-import	source entry 10599
+10654	1337309439	Caelem Ruins	Siofra River Well	resolved-at-import	source entry 10599
+10655	1337309440	Street of Sages Ruins	Siofra River Well	resolved-at-import	source entry 10599
+10656	1337309441	Caelid Waypoint Ruins	Siofra River Well	resolved-at-import	source entry 10599
+10657	1337309444	Minor Erdtree Caelid	Siofra River Well	resolved-at-import	source entry 10599
+10658	1337309445	Redmane Castle	Siofra River Well	resolved-at-import	source entry 10599
+10659	1337309446	Sellia, town of Sorcery	Siofra River Well	resolved-at-import	source entry 10599
+10660	1337309447	Deep Siofra Well	Siofra River Well	resolved-at-import	source entry 10599
+10661	1337309449	Sellia Gateway	Siofra River Well	resolved-at-import	source entry 10599
+10662	1337309450	Gaol Cave	Siofra River Well	resolved-at-import	source entry 10599
+10663	1337309451	Abandoned Cave	Siofra River Well	resolved-at-import	source entry 10599
+10664	1337309452	Dragonbarrow Cave	Siofra River Well	resolved-at-import	source entry 10599
+10665	1337309453	War-Dead Catacombs	Siofra River Well	resolved-at-import	source entry 10599
+10666	1337309454	Caelid Catacombs	Siofra River Well	resolved-at-import	source entry 10599
+10667	1337309455	Minor Erdtree Catacombs	Siofra River Well	resolved-at-import	source entry 10599
+10668	1337309458	Sellia Evergaol	Siofra River Well	resolved-at-import	source entry 10599
+10669	1337309459	Isolated Merchant´s Shack	Siofra River Well	resolved-at-import	source entry 10599
+10670	1337309468	Divine Tower of Caelid	Siofra River Well	resolved-at-import	source entry 10599
+10671	1337309469	Sellia Hideaway 	Siofra River Well	resolved-at-import	source entry 10599
+10672	1337309478	Bestial Sanctum	Siofra River Well	resolved-at-import	source entry 10599
+10673	1337309479	Minor Erdtree Dragonbarrow	Siofra River Well	resolved-at-import	source entry 10599
+10674	1337309480	Fort Faroth	Siofra River Well	resolved-at-import	source entry 10599
+10675	1337309481	Lennes´ Rise	Siofra River Well	resolved-at-import	source entry 10599
+10676	1337309485	Caelid Colosseum	Siofra River Well	resolved-at-import	source entry 10599
+10677	1337309499	Liurnia of the Lakes 	Siofra River Well	resolved-at-import	source entry 10599
+10678	1337309491	Bellum Church	Siofra River Well	resolved-at-import	source entry 10599
+10679	1337309492	Rose Church	Siofra River Well	resolved-at-import	source entry 10599
+10680	1337309493	Church of Vows	Siofra River Well	resolved-at-import	source entry 10599
+10681	1337309494	Church of Irith	Siofra River Well	resolved-at-import	source entry 10599
+10682	1337309500	Raya Lucaria Crystal Tunnel	Siofra River Well	resolved-at-import	source entry 10599
+10683	1337309501	Academy Crystal Cave	Siofra River Well	resolved-at-import	source entry 10599
+10684	1337309502	Lakeside Crystal Cave	Siofra River Well	resolved-at-import	source entry 10599
+10685	1337309503	Stillwater Cave	Siofra River Well	resolved-at-import	source entry 10599
+10686	1337309504	Cliffbottom Catacombs	Siofra River Well	resolved-at-import	source entry 10599
+10687	1337309505	Road´s End Catacombs	Siofra River Well	resolved-at-import	source entry 10599
+10688	1337309506	Black Knife Catacombs	Siofra River Well	resolved-at-import	source entry 10599
+10689	1337309507	Academy of Raya Lucaria 	Siofra River Well	resolved-at-import	source entry 10599
+10690	1337309508	Revenger´s Shack	Siofra River Well	resolved-at-import	source entry 10599
+10691	1337309509	Artist´s Shack	Siofra River Well	resolved-at-import	source entry 10599
+10692	1337309510	Biolprawn Shack	Siofra River Well	resolved-at-import	source entry 10599
+10693	1337309511	Slumbering Wolf´s Shack	Siofra River Well	resolved-at-import	source entry 10599
+10694	1337309512	Laskyar Ruins	Siofra River Well	resolved-at-import	source entry 10599
+10695	1337309513	Kingsreal Ruins	Siofra River Well	resolved-at-import	source entry 10599
+10696	1337309514	Purified Ruins	Siofra River Well	resolved-at-import	source entry 10599
+10697	1337309515	Church of Inhibition 	Siofra River Well	resolved-at-import	source entry 10599
+10698	1337309516	Royal Grave Evergaol	Siofra River Well	resolved-at-import	source entry 10599
+10699	1337309517	Cuckoo´s Evergaol	Siofra River Well	resolved-at-import	source entry 10599
+10700	1337309518	Malefactor´s Evergaol	Siofra River Well	resolved-at-import	source entry 10599
+10701	1337309519	Frenzy-Flaming Tower	Siofra River Well	resolved-at-import	source entry 10599
+10702	1337309520	Highway Lookout Tower	Siofra River Well	resolved-at-import	source entry 10599
+10703	1337309521	Jarburg	Siofra River Well	resolved-at-import	source entry 10599
+10704	1337309522	Frenzied Flame Village	Siofra River Well	resolved-at-import	source entry 10599
+10705	1337309523	Village of the Albinaurics 	Siofra River Well	resolved-at-import	source entry 10599
+10706	1337309526	Lunar Estate Ruins	Siofra River Well	resolved-at-import	source entry 10599
+10707	1337309527	Moonfolk Ruins	Siofra River Well	resolved-at-import	source entry 10599
+10708	1337309528	Chelona´s Rise	Siofra River Well	resolved-at-import	source entry 10599
+10709	1337309529	Deep Ainsel Well	Siofra River Well	resolved-at-import	source entry 10599
+10710	1337309530	Ringleader´s Evergaol	Siofra River Well	resolved-at-import	source entry 10599
+10711	1337309531	Cathedral of Manus Celes	Siofra River Well	resolved-at-import	source entry 10599
+10712	1337309587	Divine Tower of Liurnia 	Siofra River Well	resolved-at-import	source entry 10599
+10713	1337309588	Carian Study Hall	Siofra River Well	resolved-at-import	source entry 10599
+10714	1337309592	The Four Belfries	Siofra River Well	resolved-at-import	source entry 10599
+10715	1337309593	Temple Quarter	Siofra River Well	resolved-at-import	source entry 10599
+10716	1337309594	Academy Gate Town	Siofra River Well	resolved-at-import	source entry 10599
+10717	1337309595	Minor Erdtree NE	Siofra River Well	resolved-at-import	source entry 10599
+10718	1337309596	Minor Erdtree SW	Siofra River Well	resolved-at-import	source entry 10599
+10719	1337309597	Caria Manor	Siofra River Well	resolved-at-import	source entry 10599
+10720	1337309598	Converted Fringe Tower	Siofra River Well	resolved-at-import	source entry 10599
+10721	1337309599	Renna´s Rise	Siofra River Well	resolved-at-import	source entry 10599
+10722	1337309600	Ranni´s Rise	Siofra River Well	resolved-at-import	source entry 10599
+10723	1337309601	Seluvis´s Rise	Siofra River Well	resolved-at-import	source entry 10599
+10724	1337309602	Testu´s Rise	Siofra River Well	resolved-at-import	source entry 10599
+10725	1337309603	Converted Tower	Siofra River Well	resolved-at-import	source entry 10599
+10726	1337309604	Ainsel River Well	Siofra River Well	resolved-at-import	source entry 10599
+10727	1337309613	Altus 	Siofra River Well	resolved-at-import	source entry 10599
+10728	1337309608	Perfumer´s Ruins	Siofra River Well	resolved-at-import	source entry 10599
+10729	1337309609	Minor Erdtree E	Siofra River Well	resolved-at-import	source entry 10599
+10730	1337309610	Minor Erdtree N	Siofra River Well	resolved-at-import	source entry 10599
+10731	1337309611	The Shaded Castle	Siofra River Well	resolved-at-import	source entry 10599
+10732	1337309612	Golden Lineage Evergaol	Siofra River Well	resolved-at-import	source entry 10599
+10733	1337309614	Öux Ruins	Siofra River Well	resolved-at-import	source entry 10599
+10734	1337309615	Woodfolk Ruins	Siofra River Well	resolved-at-import	source entry 10599
+10735	1337309616	Minor Erdtree Church	Siofra River Well	resolved-at-import	source entry 10599
+10736	1337309617	Second Church of Marika	Siofra River Well	resolved-at-import	source entry 10599
+10737	1337309618	Stormcaller Church	Siofra River Well	resolved-at-import	source entry 10599
+10738	1337309619	Grand Lift of Dectus	Siofra River Well	resolved-at-import	source entry 10599
+10739	1337309624	Ruin-Strewn Precipice	Siofra River Well	resolved-at-import	source entry 10599
+10740	1337309625	Subterranean Shunning-Grounds	Siofra River Well	resolved-at-import	source entry 10599
+10741	1337309626	Divine Tower of West Altus	Siofra River Well	resolved-at-import	source entry 10599
+10742	1337309627	Altus Tunnel	Siofra River Well	resolved-at-import	source entry 10599
+10743	1337309628	Sealed Tunnel	Siofra River Well	resolved-at-import	source entry 10599
+10744	1337309629	Old Altus Tunnel	Siofra River Well	resolved-at-import	source entry 10599
+10745	1337309632	Craftman´s Shack	Siofra River Well	resolved-at-import	source entry 10599
+10746	1337309635	Hermit´s Shack	Siofra River Well	resolved-at-import	source entry 10599
+10747	1337309636	Wyndham Ruins	Siofra River Well	resolved-at-import	source entry 10599
+10748	1337309637	Minor Erdtree W	Siofra River Well	resolved-at-import	source entry 10599
+10749	1337309638	Fort Laiedd	Siofra River Well	resolved-at-import	source entry 10599
+10750	1337309639	Hermit Village	Siofra River Well	resolved-at-import	source entry 10599
+10751	1337309640	Corpse-Stench Shack	Siofra River Well	resolved-at-import	source entry 10599
+10752	1337309641	Writheblood Ruins	Siofra River Well	resolved-at-import	source entry 10599
+10753	1337309653	Volcano Manor	Siofra River Well	resolved-at-import	source entry 10599
+10754	1337309654	Sage´s Cave	Siofra River Well	resolved-at-import	source entry 10599
+10755	1337309655	Perfumer´s Grotto	Siofra River Well	resolved-at-import	source entry 10599
+10756	1337309656	Volcano Cave	Siofra River Well	resolved-at-import	source entry 10599
+10757	1337309657	Seethewater Cave	Siofra River Well	resolved-at-import	source entry 10599
+10758	1337309658	Auriza Side Tomb	Siofra River Well	resolved-at-import	source entry 10599
+10759	1337309659	Wyndham Catacombs 	Siofra River Well	resolved-at-import	source entry 10599
+10760	1337309660	Unsightly Catacombs	Siofra River Well	resolved-at-import	source entry 10599
+10761	1337309661	Auriza Hero´s Grave	Siofra River Well	resolved-at-import	source entry 10599
+10762	1337309662	Gelmir Hero´s Grave	Siofra River Well	resolved-at-import	source entry 10599
+10763	1337309663	Sainted Hero´s Grave	Siofra River Well	resolved-at-import	source entry 10599
+10764	1337309670	Highway Lookout Tower	Siofra River Well	resolved-at-import	source entry 10599
+10765	1337309671	Mirage Rise	Siofra River Well	resolved-at-import	source entry 10599
+10766	1337309672	Dominula, Windmill Village	Siofra River Well	resolved-at-import	source entry 10599
+10767	1337309673	Village Windmill Pasture	Siofra River Well	resolved-at-import	source entry 10599
+10768	1337309674	East Windmill Pasture	Siofra River Well	resolved-at-import	source entry 10599
+10769	1337309675	West Windmill Pasture	Siofra River Well	resolved-at-import	source entry 10599
+10770	1337309676	Hermit Merchant´s Shack	Siofra River Well	resolved-at-import	source entry 10599
+10771	1337309677	St. Trina´s Hideaway	Siofra River Well	resolved-at-import	source entry 10599
+10772	1337309685	Leyendell Colosseum	Siofra River Well	resolved-at-import	source entry 10599
+10773	1337309686	Mountaintops of the Giants 	Siofra River Well	resolved-at-import	source entry 10599
+10774	1337309691	Forge of the Giants	Siofra River Well	resolved-at-import	source entry 10599
+10775	1337309692	Minor Erdtree NE	Siofra River Well	resolved-at-import	source entry 10599
+10776	1337309693	Castle Sol	Siofra River Well	resolved-at-import	source entry 10599
+10777	1337309694	Grand Lift of Rold	Siofra River Well	resolved-at-import	source entry 10599
+10778	1337309695	Guardian´s Garrison	Siofra River Well	resolved-at-import	source entry 10599
+10779	1337309696	Heretical Rise	Siofra River Well	resolved-at-import	source entry 10599
+10780	1337309697	Lord Contender´s Evergaol	Siofra River Well	resolved-at-import	source entry 10599
+10781	1337309698	Shack of the Lofty	Siofra River Well	resolved-at-import	source entry 10599
+10782	1337309699	Stargazer´s Ruins	Siofra River Well	resolved-at-import	source entry 10599
+10783	1337309700	Zamor Ruins	Siofra River Well	resolved-at-import	source entry 10599
+10784	1337309701	Church of Repose	Siofra River Well	resolved-at-import	source entry 10599
+10785	1337309702	First Church of Marika	Siofra River Well	resolved-at-import	source entry 10599
+10786	1337309703	Giants´ Mountaintop Catacombs	Siofra River Well	resolved-at-import	source entry 10599
+10787	1337309704	Giant-Conquering Hero´s Grave	Siofra River Well	resolved-at-import	source entry 10599
+10788	1337309715	Yelough Anix Tunnel	Siofra River Well	resolved-at-import	source entry 10599
+10789	1337309716	Spiritcaller Cave	Siofra River Well	resolved-at-import	source entry 10599
+10790	1337309717	Cave of the Forlorn	Siofra River Well	resolved-at-import	source entry 10599
+10791	1337309718	Consecrated Snowfield Catacombs	Siofra River Well	resolved-at-import	source entry 10599
+10792	1337309720	Minor Erdtree NW	Siofra River Well	resolved-at-import	source entry 10599
+10793	1337309721	Albinauric Rise	Siofra River Well	resolved-at-import	source entry 10599
+10794	1337309722	Ordina, Liturgical Town	Siofra River Well	resolved-at-import	source entry 10599
+10795	1337309723	Yelough Anix Ruins	Siofra River Well	resolved-at-import	source entry 10599
+10796	1337309724	Apostate Dereclict	Siofra River Well	resolved-at-import	source entry 10599
+10797	1337309734	Hidden Path to the Haligtree	Siofra River Well	resolved-at-import	source entry 10599
+10798	1337309743	Underground	Siofra River Well	resolved-at-import	source entry 10599
+10799	1337309744	Ainsel River 	Siofra River Well	resolved-at-import	source entry 10599
+10800	1337309740	Uhl Palace Ruins	Siofra River Well	resolved-at-import	source entry 10599
+10801	1337309750	Uhl Palace Ruins	Siofra River Well	resolved-at-import	source entry 10599
+10802	1337309749	Nokstella Eternal City	Siofra River Well	resolved-at-import	source entry 10599
+10803	1337309748	Grand Cloister	Siofra River Well	resolved-at-import	source entry 10599
+10804	1337309745	Siofra River	Siofra River Well	resolved-at-import	source entry 10599
+10805	1337309762	Mohgwyn Dynasty Mausoleum	Siofra River Well	resolved-at-import	source entry 10599
+10806	1337309768	Hallowhorn Grounds	Siofra River Well	resolved-at-import	source entry 10599
+10807	1337309769	Hollowhorn Grounds	Siofra River Well	resolved-at-import	source entry 10599
+10808	1337309770	Siofra Aqueduct	Siofra River Well	resolved-at-import	source entry 10599
+10809	1337309771	Night´s Sacred Ground	Siofra River Well	resolved-at-import	source entry 10599
+10810	1337309772	Nokron Eternal City	Siofra River Well	resolved-at-import	source entry 10599
+10815	1337309267	Pidia's Bell Bearing	Ghost-Glovewort Picker's Bell Bearing [3]	resolved-at-import	source entry 10867
+10816	1337309268	Seluvis's Bell Bearing	Ghost-Glovewort Picker's Bell Bearing [3]	resolved-at-import	source entry 10867
+10817	1337309269	Patches's Bell Bearing	Ghost-Glovewort Picker's Bell Bearing [3]	resolved-at-import	source entry 10867
+10818	1337309270	Sellen's Bell Bearing	Ghost-Glovewort Picker's Bell Bearing [3]	resolved-at-import	source entry 10867
+10819	1337309271	D's Bell Bearing	Ghost-Glovewort Picker's Bell Bearing [3]	resolved-at-import	source entry 10867
+10820	1337309272	Bernahl's Bell Bearing	Ghost-Glovewort Picker's Bell Bearing [3]	resolved-at-import	source entry 10867
+10821	1337309273	Miriel's Bell Bearing	Ghost-Glovewort Picker's Bell Bearing [3]	resolved-at-import	source entry 10867
+10822	1337309274	Gostoc's Bell Bearing	Ghost-Glovewort Picker's Bell Bearing [3]	resolved-at-import	source entry 10867
+10823	1337309275	Thops's Bell Bearing	Ghost-Glovewort Picker's Bell Bearing [3]	resolved-at-import	source entry 10867
+10824	1337309276	Kalé's Bell Bearing	Ghost-Glovewort Picker's Bell Bearing [3]	resolved-at-import	source entry 10867
+10825	1337309277	Nomadic Merchant's Bell Bearing [1]	Ghost-Glovewort Picker's Bell Bearing [3]	resolved-at-import	source entry 10867
+10826	1337309278	Nomadic Merchant's Bell Bearing [2]	Ghost-Glovewort Picker's Bell Bearing [3]	resolved-at-import	source entry 10867
+10827	1337309279	Nomadic Merchant's Bell Bearing [3]	Ghost-Glovewort Picker's Bell Bearing [3]	resolved-at-import	source entry 10867
+10828	1337309280	Nomadic Merchant's Bell Bearing [4]	Ghost-Glovewort Picker's Bell Bearing [3]	resolved-at-import	source entry 10867
+10829	1337309281	Nomadic Merchant's Bell Bearing [5]	Ghost-Glovewort Picker's Bell Bearing [3]	resolved-at-import	source entry 10867
+10830	1337309282	Isolated Merchant's Bell Bearing [1]	Ghost-Glovewort Picker's Bell Bearing [3]	resolved-at-import	source entry 10867
+10831	1337309283	Isolated Merchant's Bell Bearing [2]	Ghost-Glovewort Picker's Bell Bearing [3]	resolved-at-import	source entry 10867
+10832	1337309291	Isolated Merchant's Bell Bearing [3]	Ghost-Glovewort Picker's Bell Bearing [3]	resolved-at-import	source entry 10867
+10833	1337309284	Nomadic Merchant's Bell Bearing [1]	Ghost-Glovewort Picker's Bell Bearing [3]	resolved-at-import	source entry 10867
+10834	1337309286	Nomadic Merchant's Bell Bearing [2]	Ghost-Glovewort Picker's Bell Bearing [3]	resolved-at-import	source entry 10867
+10835	1337309287	Nomadic Merchant's Bell Bearing [3]	Ghost-Glovewort Picker's Bell Bearing [3]	resolved-at-import	source entry 10867
+10836	1337309288	Nomadic Merchant's Bell Bearing [4]	Ghost-Glovewort Picker's Bell Bearing [3]	resolved-at-import	source entry 10867
+10837	1337309289	Nomadic Merchant's Bell Bearing [5]	Ghost-Glovewort Picker's Bell Bearing [3]	resolved-at-import	source entry 10867
+10838	1337309290	Nomadic Merchant's Bell Bearing [6]	Ghost-Glovewort Picker's Bell Bearing [3]	resolved-at-import	source entry 10867
+10839	1337309285	Hermit Merchant's Bell Bearing [1]	Ghost-Glovewort Picker's Bell Bearing [3]	resolved-at-import	source entry 10867
+10840	1337309292	Hermit Merchant's Bell Bearing [2]	Ghost-Glovewort Picker's Bell Bearing [3]	resolved-at-import	source entry 10867
+10841	1337309294	Hermit Merchant's Bell Bearing [3]	Ghost-Glovewort Picker's Bell Bearing [3]	resolved-at-import	source entry 10867
+10842	1337309293	Abandoned Merchant's Bell Bearing	Ghost-Glovewort Picker's Bell Bearing [3]	resolved-at-import	source entry 10867
+10843	1337309295	Imprisoned Merchant's Bell Bearing	Ghost-Glovewort Picker's Bell Bearing [3]	resolved-at-import	source entry 10867
+10844	1337309296	Iji's Bell Bearing	Ghost-Glovewort Picker's Bell Bearing [3]	resolved-at-import	source entry 10867
+10845	1337309297	Rogier's Bell Bearing	Ghost-Glovewort Picker's Bell Bearing [3]	resolved-at-import	source entry 10867
+10846	1337309298	Blackguard's Bell Bearing	Ghost-Glovewort Picker's Bell Bearing [3]	resolved-at-import	source entry 10867
+10847	1337309299	Corhyn's Bell Bearing	Ghost-Glovewort Picker's Bell Bearing [3]	resolved-at-import	source entry 10867
+10848	1337309300	Gowry's Bell Bearing	Ghost-Glovewort Picker's Bell Bearing [3]	resolved-at-import	source entry 10867
+10849	1337309301	Bone Peddler's Bell Bearing	Ghost-Glovewort Picker's Bell Bearing [3]	resolved-at-import	source entry 10867
+10850	1337309302	Meat Peddler's Bell Bearing	Ghost-Glovewort Picker's Bell Bearing [3]	resolved-at-import	source entry 10867
+10851	1337309303	Medicine Peddler's Bell Bearing	Ghost-Glovewort Picker's Bell Bearing [3]	resolved-at-import	source entry 10867
+10852	1337309304	Gravity Stone Peddler's Bell Bearing	Ghost-Glovewort Picker's Bell Bearing [3]	resolved-at-import	source entry 10867
+10853	1337309305	Smithing-Stone Miner's Bell Bearing [1]	Ghost-Glovewort Picker's Bell Bearing [3]	resolved-at-import	source entry 10867
+10854	1337309306	Smithing-Stone Miner's Bell Bearing [2]	Ghost-Glovewort Picker's Bell Bearing [3]	resolved-at-import	source entry 10867
+10855	1337309307	Smithing-Stone Miner's Bell Bearing [3]	Ghost-Glovewort Picker's Bell Bearing [3]	resolved-at-import	source entry 10867
+10856	1337309308	Smithing-Stone Miner's Bell Bearing [4]	Ghost-Glovewort Picker's Bell Bearing [3]	resolved-at-import	source entry 10867
+10857	1337309309	Somberstone Miner's Bell Bearing [1]	Ghost-Glovewort Picker's Bell Bearing [3]	resolved-at-import	source entry 10867
+10858	1337309310	Somberstone Miner's Bell Bearing [2]	Ghost-Glovewort Picker's Bell Bearing [3]	resolved-at-import	source entry 10867
+10859	1337309311	Somberstone Miner's Bell Bearing [3]	Ghost-Glovewort Picker's Bell Bearing [3]	resolved-at-import	source entry 10867
+10860	1337309312	Somberstone Miner's Bell Bearing [4]	Ghost-Glovewort Picker's Bell Bearing [3]	resolved-at-import	source entry 10867
+10861	1337309313	Somberstone Miner's Bell Bearing [5]	Ghost-Glovewort Picker's Bell Bearing [3]	resolved-at-import	source entry 10867
+10862	1337309314	Glovewort Picker's Bell Bearing [1]	Ghost-Glovewort Picker's Bell Bearing [3]	resolved-at-import	source entry 10867
+10863	1337309315	Glovewort Picker's Bell Bearing [2]	Ghost-Glovewort Picker's Bell Bearing [3]	resolved-at-import	source entry 10867
+10864	1337309316	Glovewort Picker's Bell Bearing [3]	Ghost-Glovewort Picker's Bell Bearing [3]	resolved-at-import	source entry 10867
+10865	1337309317	Ghost-Glovewort Picker's Bell Bearing [1]	Ghost-Glovewort Picker's Bell Bearing [3]	resolved-at-import	source entry 10867
+10866	1337309318	Ghost-Glovewort Picker's Bell Bearing [2]	Ghost-Glovewort Picker's Bell Bearing [3]	resolved-at-import	source entry 10867
+10877	1337309794	Limgrave Arena	Caelid Arena	resolved-at-import	source entry 10879
+10878	1337309797	Leyndell	Caelid Arena	resolved-at-import	source entry 10879
+10882	1337317105	Game Finished	Age of Fracture 	resolved-at-import	source entry 10888
+10883	1337317106	Lord of The Frenzied Flame 	Age of Fracture 	resolved-at-import	source entry 10888
+10884	1337317107	Age of the Stars 	Age of Fracture 	resolved-at-import	source entry 10888
+10885	1337317108	Blessing of Despair 	Age of Fracture 	resolved-at-import	source entry 10888
+10886	1337317109	Age of Duskborn	Age of Fracture 	resolved-at-import	source entry 10888
+10887	1337317111	Age of Duskborn	Age of Fracture 	resolved-at-import	source entry 10888
+10909	5538	Param ID	ID 	unresolved-at-import	dropdown source not found: ID 
+10986	1337199547	NoDead	ON_OFF	unresolved-at-import	dropdown source not found: ON_OFF
+10987	1337199548	NoDamage	ON_OFF	unresolved-at-import	dropdown source not found: ON_OFF
+10988	1337199549	NoFPConsumption	ON_OFF	unresolved-at-import	dropdown source not found: ON_OFF
+10989	1337199550	NoStaminaConsumption	ON_OFF	unresolved-at-import	dropdown source not found: ON_OFF
+10990	1337199551	NoGoodsConsume	ON_OFF	unresolved-at-import	dropdown source not found: ON_OFF
+11045	1987705424	NpcParam Dropdown	NPCParamDropdown	resolved-at-import	source entry 12734
+12684	5543	Param ID	ID 	unresolved-at-import	dropdown source not found: ID 
+12850	1337193281	Ash of War	AshofWarDropdown	resolved-at-import	source entry 12733
